@@ -368,6 +368,8 @@ The ingredients of the proof of Theorem 3 (Glynn, Theorems 3–4; Jungnickel–K
 
 **Not read, and results may be there:** the text of Matulić-Bedenić (1985, Rad. Mat. 1); the texts of Ho–Moorhouse (1985), Evans–McFarland (1984), Evans (1989), Ho (1986); R. B. Killgrove, E. T. Parker, E. Milne, *Low order projective planes*, Congr. Numer. 17 (1976) 365–390; R. B. Killgrove et al., Congr. Numer. 97 (1993) 137–141 and 127 (1997) 57–66; N. S. Mendelsohn, B. Wolk (1985); D. Jungnickel, on Lenz–Barlotti class at least I.3 (2003); the books of Dembowski, Kallaher, Lüneburg and Hsu.
 
+A later result on triangles whose net is a group (Z_10 or D_5; no collineation assumed): [projective-plane-order-11-group-triangle-net](https://github.com/yudaikobayashi/projective-plane-order-11-group-triangle-net).
+
 If you know a reference for one of the results, please open an issue.
 
 ## 9. Programs
