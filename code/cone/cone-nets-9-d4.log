@@ -1,0 +1,8 @@
+group D4 order n=9; cone 3-nets (normal form): 448
+cone 4-nets (normal form): 1440  nodes 413117
+4net |3: V0=0x4|4: V0=0x1 : 1152
+4net |3: V0=0x4|4: V0=1x1 : 288
+candidate columns 1 : 1440
+largest cone extension: 5 classes : 1440
+complete planes (sets of columns): 0
+DONE

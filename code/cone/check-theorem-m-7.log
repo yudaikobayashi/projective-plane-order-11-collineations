@@ -1,0 +1,33 @@
+Desargues p=7 r_j: 2 3 4 5 6  R_j perp R_-j: 1  nu_j(K)-nu_-j(K^c)=|K|-r_j: 1
+k=3 Desarg-type Col_j MDS length p+1, rank 2 : 10
+k=3 Desarg-type R_j|K MDS with rank 2<k : 10
+k=3 Desarg-type nu=00001 : 5
+k=3 Desarg-type nu=10000 : 5
+k=3 nets : 40
+k=3 non-Desarg nu=00000 : 30
+k=4 Desarg-type Col_j MDS length p+1, rank 2 : 40
+k=4 Desarg-type R_j|K MDS with rank 2<k : 40
+k=4 Desarg-type nu=00012 : 20
+k=4 Desarg-type nu=21000 : 20
+k=4 nets : 64
+k=4 non-Desarg nu=00010 : 12
+k=4 non-Desarg nu=01000 : 12
+k=5 Desarg-type Col_j MDS length p+1, rank 2 : 160
+k=5 Desarg-type R_j|K MDS with rank 2<k : 160
+k=5 Desarg-type nu=00123 : 80
+k=5 Desarg-type nu=32100 : 80
+k=5 nets : 160
+k=6 Desarg-type Col_j MDS length p+1, rank 2 : 240
+k=6 Desarg-type Col_j MDS length p+1, rank 6 : 240
+k=6 Desarg-type R_j|K MDS with rank 2<k : 240
+k=6 Desarg-type nu=01234 : 120
+k=6 Desarg-type nu=43210 : 120
+k=6 nets : 240
+k=8 Desarg-type Col_j MDS length p+1, rank 2 : 41
+k=8 Desarg-type Col_j MDS length p+1, rank 6 : 41
+k=8 Desarg-type R_j|K MDS with rank 2<k : 41
+k=8 Desarg-type R_j|K MDS with rank 6<k : 41
+k=8 Desarg-type nu=23456 : 20
+k=8 Desarg-type nu=65432 : 21
+k=8 nets : 41
+DONE

@@ -1,0 +1,21 @@
+group Z8 order n=9; cone 3-nets (normal form): 448
+plane 3-subnets with relation 120 rank=37 Fano=0 points: 0x91 lines: 0x91: (8,0,1,2,3,4,5,6,7,0) (0,8,3,5,1,4,2,7,6,4) (0,0,0,0,0,0,0,0,0,8) (0,1,4,2,7,6,8,3,5,7) (0,2,7,6,8,3,5,1,4,1) (0,3,5,1,4,2,7,6,8,5) (0,4,2,7,6,8,3,5,1,0) (0,5,1,4,2,7,6,8,3,6) (0,6,8,3,5,1,4,2,7,3) (0,7,6,8,3,5,1,4,2,2) 
+cone 4-nets (normal form): 1680  nodes 440929
+4net |3: V0=0x3 V0=2x1|4: V0=2x1 : 576
+4net |3: V0=0x3 V0=2x1|4: V0=5x1 : 48
+4net |3: V0=0x4|4: V0=0x1 : 720
+4net |3: V0=0x4|4: V0=2x1 : 216
+4net |3: V0=0x4|4: V0=3x1 : 36
+4net |3: V0=2x4|4: V0=6x1 : 72
+4net |3: V0=2x4|4: V0=7x1 : 12
+candidate columns 0 : 1272
+candidate columns 1 : 144
+candidate columns 2 : 180
+candidate columns 6 : 84
+largest cone extension: 4 classes : 1272
+largest cone extension: 5 classes : 144
+largest cone extension: 6 classes : 180
+largest cone extension: 10 classes : 84
+complete planes (sets of columns): 84
+plane 3-subnets with relation 120 rank=37 Fano=0 points: 0x91 lines: 0x91 : 84
+DONE

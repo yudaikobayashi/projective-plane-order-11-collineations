@@ -1,0 +1,14 @@
+quotient k=2: generated 630, classes 1
+quotient k=3: generated 144, classes 1
+quotient k=4: generated 31, classes 3
+quotient k=5: generated 30, classes 2
+quotient k=6: generated 10, classes 2
+quotient k=7: generated 8, classes 1
+quotient k=8: generated 3, classes 1
+quotient k=9: generated 2, classes 1
+quotient k=10: generated 1, classes 1
+P#0 |Aut P|=1440(perm)x2 nodes=945 raw=84 gaugeclasses=42 isoclasses=3  0.6s
+  net#0.0 orbit=20 V0[3]: 0x108 2x12 rank=40
+  net#0.1 orbit=20 V0[3]: 0x72 2x48 rank=40
+  net#0.2 orbit=2 V0[3]: 2x120 rank=36
+TOTAL n=9 k=10 quotients=1 gaugeclasses=42 isoclasses=3  cpu 0.6s

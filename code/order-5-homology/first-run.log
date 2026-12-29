@@ -1,0 +1,408 @@
+n=9 H=Z2 d=4: loaded 357 2-net types from types9_2.txt
+2-net types: 357 (0.0s)
+type 0 mult 9216: candidates 4680 tests 18707232 | nodes by k: 1 4680 0 0 0 0 0 0 0 | maximal by k: 0 4680 0 0 0 0 0 0 0 | planes 0 | 2.5s
+type 1 mult 12288: candidates 4040 tests 13830944 | nodes by k: 1 4040 16 0 0 0 0 0 0 | maximal by k: 0 4028 16 0 0 0 0 0 0 | planes 0 | 4.8s
+type 2 mult 3072: candidates 4232 tests 15272016 | nodes by k: 1 4232 160 16 0 0 0 0 0 | maximal by k: 0 4124 136 16 0 0 0 0 0 | planes 0 | 7.1s
+type 3 mult 768: candidates 10848 tests 102969216 | nodes by k: 1 10848 48 0 0 0 0 0 0 | maximal by k: 0 10752 48 0 0 0 0 0 0 | planes 0 | 11.1s
+type 4 mult 2304: candidates 8288 tests 60104832 | nodes by k: 1 8288 144 16 0 0 0 0 0 | maximal by k: 0 8184 96 16 0 0 0 0 0 | planes 0 | 14.2s
+type 5 mult 12288: candidates 3784 tests 12264224 | nodes by k: 1 3784 512 0 0 0 0 0 0 | maximal by k: 0 3720 512 0 0 0 0 0 0 | planes 0 | 16.8s
+NET k=10 maximal=1 cyclic3=120/120 rank=41 Fano=51840 points: 3840x81 5184x10 lines: 0x1 4032x90 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDFHCEHBFFIDBGBIEHCEGIGCDBDFHCEGIAAAABDFHGIBDHGDCEBHGIFEBFHCEDCIFBDFHBDFHCEGIAAAAIBDFFCHDHFBEDICGEGIBGHECBDFHEGIBFHCEHCEGAAAADBGHIEFCCDHFGIBDBFDIBDFHDICGIFEBGBIEECFIAAAABHGDHGDCCDHFFEBHBDFHGHECDCIFIGCDHDGBCIFEAAAAFEBHBFDIEBHGBDFHFCHDHGDCEHBFBEIGIFEBGDCIAAAADBGHCIFEBDFHIBDFGIBDDFHCFHCEBEIGCGEHECFIAAAAHDGBBDFHHFBEEBHGFIDBCGEHGDCIDCIFBHGDIEFCAAAA
+NET k=10 maximal=1 cyclic3=0/120 rank=41 Fano=51840 points: 0x1 4032x90 lines: 3840x81 5184x10 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDFHCEHBFFIDBGBIEHCEGIGCDBDFHCEGIAAAABDFHIBDFFCHDHFBEDICGEGIBGHECBDFHBDFHCEGIAAAAFHCEIFEBDCIFHGDCGIBDEBHGBDFHEGIBHCEGGIBDAAAADBGHIEFCCDHFFHCEBFDIBDFHDICGGBIEHGDCECFIAAAABHGDIFEBCDHFFEBHBDFHGHECIGCDEBHGHDGBCIFEAAAAFEBHBFDIDCIFBDFHFCHDEHBFIFEBBEIGHGDCGDCIAAAADBGHCIFEBDFHIBDFDFHCFHCEGIBDBEIGCGEHECFIAAAAHDGBBDFHHFBEFIDBDCIFCGEHGDCIEBHGBHGDIEFCAAAA
+type 6 mult 3072: candidates 3976 tests 13609460 | nodes by k: 1 3976 644 112 140 112 56 16 2 | maximal by k: 0 3840 588 0 0 0 0 0 2 | planes 2 | 19.4s
+type 7 mult 9216: candidates 4424 tests 16812832 | nodes by k: 1 4424 544 0 0 0 0 0 0 | maximal by k: 0 4328 544 0 0 0 0 0 0 | planes 0 | 22.2s
+type 8 mult 2304: candidates 6752 tests 39890816 | nodes by k: 1 6752 0 0 0 0 0 0 0 | maximal by k: 0 6752 0 0 0 0 0 0 0 | planes 0 | 25.0s
+NET k=10 maximal=1 cyclic3=66/120 rank=41 Fano=33696 points: 2592x91 lines: 2592x91 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCFHEDCIFEHGBFBEIGIBDHGDCIECGBDFHCIDFAAAABDFHHECGFCIEIFBDDHGBGBEIEGHCBDFHBGIDCIDFAAAAGDHCIECGEHGBHCFEDFBHFBEIBDFHGDHCIEBGDCIFAAAABFEHHGCEFBDIEHFBCIGDBDFHEHGBGBHDIECGCGDIAAAADIFCBFEHFCIEHDBFBDFHFBEIHGCEEHGBIFBDDIFCAAAACEIFBDHGGCDHBDFHHCFEEHGCGIBDFBEHCGDIBDHGAAAAIECFDFIBBDFHDFBHFCEIHGDCEIGBGBHDCEIFIDCGAAAABHFEBDFHIECGDFIBFBEIBHFEHDBFGCDHEGHCCIGDAAAA
+type 9 mult 768: candidates 12896 tests 145541680 | nodes by k: 1 12896 928 480 568 448 224 64 8 | maximal by k: 0 12248 656 0 8 0 0 0 8 | planes 8 | 30.2s
+type 10 mult 36864: candidates 3496 tests 10683416 | nodes by k: 1 3496 0 0 0 0 0 0 0 | maximal by k: 0 3496 0 0 0 0 0 0 0 | planes 0 | 32.9s
+type 11 mult 18432: candidates 4600 tests 18512952 | nodes by k: 1 4600 0 0 0 0 0 0 0 | maximal by k: 0 4600 0 0 0 0 0 0 0 | planes 0 | 35.5s
+type 12 mult 147456: candidates 3680 tests 11839160 | nodes by k: 1 3680 0 0 0 0 0 0 0 | maximal by k: 0 3680 0 0 0 0 0 0 0 | planes 0 | 38.9s
+type 13 mult 73728: candidates 3448 tests 10401304 | nodes by k: 1 3448 0 0 0 0 0 0 0 | maximal by k: 0 3448 0 0 0 0 0 0 0 | planes 0 | 40.9s
+type 14 mult 147456: candidates 3648 tests 11630200 | nodes by k: 1 3648 0 0 0 0 0 0 0 | maximal by k: 0 3648 0 0 0 0 0 0 0 | planes 0 | 43.1s
+type 15 mult 36864: candidates 4520 tests 17866232 | nodes by k: 1 4520 0 0 0 0 0 0 0 | maximal by k: 0 4520 0 0 0 0 0 0 0 | planes 0 | 45.2s
+type 16 mult 36864: candidates 4360 tests 16620600 | nodes by k: 1 4360 0 0 0 0 0 0 0 | maximal by k: 0 4360 0 0 0 0 0 0 0 | planes 0 | 47.5s
+type 17 mult 18432: candidates 4632 tests 18773496 | nodes by k: 1 4632 0 0 0 0 0 0 0 | maximal by k: 0 4632 0 0 0 0 0 0 0 | planes 0 | 49.7s
+type 18 mult 9216: candidates 5080 tests 22362272 | nodes by k: 1 5080 16 0 0 0 0 0 0 | maximal by k: 0 5048 16 0 0 0 0 0 0 | planes 0 | 51.9s
+type 19 mult 36864: candidates 3560 tests 11085464 | nodes by k: 1 3560 4 0 0 0 0 0 0 | maximal by k: 0 3552 4 0 0 0 0 0 0 | planes 0 | 54.3s
+type 20 mult 18432: candidates 4312 tests 16269176 | nodes by k: 1 4312 0 0 0 0 0 0 0 | maximal by k: 0 4312 0 0 0 0 0 0 0 | planes 0 | 56.5s
+type 21 mult 18432: candidates 4536 tests 17888184 | nodes by k: 1 4536 8 0 0 0 0 0 0 | maximal by k: 0 4520 8 0 0 0 0 0 0 | planes 0 | 59.3s
+type 22 mult 147456: candidates 3220 tests 9055736 | nodes by k: 1 3220 0 0 0 0 0 0 0 | maximal by k: 0 3220 0 0 0 0 0 0 0 | planes 0 | 61.9s
+type 23 mult 147456: candidates 3324 tests 9655456 | nodes by k: 1 3324 0 0 0 0 0 0 0 | maximal by k: 0 3324 0 0 0 0 0 0 0 | planes 0 | 64.2s
+type 24 mult 147456: candidates 3116 tests 8486528 | nodes by k: 1 3116 1 0 0 0 0 0 0 | maximal by k: 0 3114 1 0 0 0 0 0 0 | planes 0 | 66.6s
+type 25 mult 147456: candidates 3292 tests 9472032 | nodes by k: 1 3292 0 0 0 0 0 0 0 | maximal by k: 0 3292 0 0 0 0 0 0 0 | planes 0 | 68.9s
+type 26 mult 49152: candidates 3172 tests 8782136 | nodes by k: 1 3172 0 0 0 0 0 0 0 | maximal by k: 0 3172 0 0 0 0 0 0 0 | planes 0 | 71.3s
+type 27 mult 147456: candidates 3292 tests 9469792 | nodes by k: 1 3292 0 0 0 0 0 0 0 | maximal by k: 0 3292 0 0 0 0 0 0 0 | planes 0 | 74.0s
+type 28 mult 9216: candidates 3496 tests 10299360 | nodes by k: 1 3496 536 0 0 0 0 0 0 | maximal by k: 0 3400 536 0 0 0 0 0 0 | planes 0 | 76.3s
+type 29 mult 2304: candidates 10752 tests 100495776 | nodes by k: 1 10752 2544 96 0 0 0 0 0 | maximal by k: 0 9968 2316 96 0 0 0 0 0 | planes 0 | 80.2s
+NET k=10 maximal=1 cyclic3=66/120 rank=41 Fano=33696 points: 2592x91 lines: 2592x91 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEHFDFBIEHGCFICDGCIEHBEGIGDBBDFHCEFHAAAABDGIHGEBGICEDCHGIFDCFHBDEBIFBDFHBDIGCEGIAAAAFBHDICDFHFECEGCHDIFBGHBEBDFHEHGCIGDBGCIEAAAADFBIBDFHHBEGCEHFFICDBDFHDFBIFICDHBEGEHGCAAAAIGDBCEHFGCIEBDFHBDFHGICEEBIFIFDCCEFHHGEBAAAAFHBDBDGIDCHGBDFHFBHDHFECDIFBICDFBDIGGHBEAAAAEGCHCEGIBDFHICDFGHBEEGCHBDIGFBHDCEGIDIFBAAAAHFECBDFHHGEBDCHGFHBDGICECEFHEBIFBDGIIFDCAAAA
+type 30 mult 24576: candidates 3552 tests 10993179 | nodes by k: 1 3552 427 57 70 56 28 8 1 | maximal by k: 0 3448 396 1 0 0 0 0 1 | planes 1 | 83.5s
+type 31 mult 73728: candidates 3296 tests 9464552 | nodes by k: 1 3296 0 0 0 0 0 0 0 | maximal by k: 0 3296 0 0 0 0 0 0 0 | planes 0 | 85.8s
+type 32 mult 73728: candidates 3408 tests 10145032 | nodes by k: 1 3408 129 0 0 0 0 0 0 | maximal by k: 0 3374 129 0 0 0 0 0 0 | planes 0 | 88.0s
+type 33 mult 147456: candidates 3184 tests 8856160 | nodes by k: 1 3184 0 0 0 0 0 0 0 | maximal by k: 0 3184 0 0 0 0 0 0 0 | planes 0 | 90.7s
+type 34 mult 147456: candidates 3288 tests 9450760 | nodes by k: 1 3288 0 0 0 0 0 0 0 | maximal by k: 0 3288 0 0 0 0 0 0 0 | planes 0 | 93.3s
+type 35 mult 73728: candidates 3200 tests 8927976 | nodes by k: 1 3200 0 0 0 0 0 0 0 | maximal by k: 0 3200 0 0 0 0 0 0 0 | planes 0 | 95.2s
+type 36 mult 73728: candidates 3584 tests 11200601 | nodes by k: 1 3584 43 2 0 0 0 0 0 | maximal by k: 0 3557 37 2 0 0 0 0 0 | planes 0 | 97.6s
+type 37 mult 147456: candidates 3328 tests 9674432 | nodes by k: 1 3328 0 0 0 0 0 0 0 | maximal by k: 0 3328 0 0 0 0 0 0 0 | planes 0 | 100.2s
+type 38 mult 147456: candidates 3264 tests 9301616 | nodes by k: 1 3264 0 0 0 0 0 0 0 | maximal by k: 0 3264 0 0 0 0 0 0 0 | planes 0 | 102.7s
+type 39 mult 147456: candidates 3320 tests 9630208 | nodes by k: 1 3320 0 0 0 0 0 0 0 | maximal by k: 0 3320 0 0 0 0 0 0 0 | planes 0 | 104.9s
+type 40 mult 73728: candidates 3280 tests 9395248 | nodes by k: 1 3280 32 0 0 0 0 0 0 | maximal by k: 0 3264 32 0 0 0 0 0 0 | planes 0 | 107.3s
+type 41 mult 147456: candidates 3112 tests 8465792 | nodes by k: 1 3112 0 0 0 0 0 0 0 | maximal by k: 0 3112 0 0 0 0 0 0 0 | planes 0 | 109.5s
+type 42 mult 73728: candidates 3224 tests 9074544 | nodes by k: 1 3224 6 0 0 0 0 0 0 | maximal by k: 0 3216 6 0 0 0 0 0 0 | planes 0 | 111.9s
+type 43 mult 73728: candidates 3336 tests 9710512 | nodes by k: 1 3336 128 0 0 0 0 0 0 | maximal by k: 0 3304 128 0 0 0 0 0 0 | planes 0 | 114.1s
+type 44 mult 147456: candidates 3216 tests 9034368 | nodes by k: 1 3216 0 0 0 0 0 0 0 | maximal by k: 0 3216 0 0 0 0 0 0 0 | planes 0 | 116.1s
+type 45 mult 147456: candidates 3208 tests 8997136 | nodes by k: 1 3208 1 0 0 0 0 0 0 | maximal by k: 0 3206 1 0 0 0 0 0 0 | planes 0 | 118.2s
+type 46 mult 73728: candidates 3400 tests 10060240 | nodes by k: 1 3400 1 0 0 0 0 0 0 | maximal by k: 0 3398 1 0 0 0 0 0 0 | planes 0 | 120.3s
+type 47 mult 73728: candidates 3344 tests 9751088 | nodes by k: 1 3344 0 0 0 0 0 0 0 | maximal by k: 0 3344 0 0 0 0 0 0 0 | planes 0 | 122.4s
+type 48 mult 147456: candidates 3200 tests 8944432 | nodes by k: 1 3200 0 0 0 0 0 0 0 | maximal by k: 0 3200 0 0 0 0 0 0 0 | planes 0 | 124.5s
+type 49 mult 73728: candidates 3304 tests 9527056 | nodes by k: 1 3304 128 0 0 0 0 0 0 | maximal by k: 0 3272 128 0 0 0 0 0 0 | planes 0 | 126.7s
+type 50 mult 73728: candidates 3176 tests 8784552 | nodes by k: 1 3176 32 0 0 0 0 0 0 | maximal by k: 0 3160 32 0 0 0 0 0 0 | planes 0 | 128.8s
+type 51 mult 147456: candidates 3176 tests 8807808 | nodes by k: 1 3176 0 0 0 0 0 0 0 | maximal by k: 0 3176 0 0 0 0 0 0 0 | planes 0 | 131.1s
+type 52 mult 24576: candidates 3432 tests 10196808 | nodes by k: 1 3432 16 0 0 0 0 0 0 | maximal by k: 0 3424 16 0 0 0 0 0 0 | planes 0 | 133.3s
+type 53 mult 73728: candidates 3248 tests 9198288 | nodes by k: 1 3248 0 0 0 0 0 0 0 | maximal by k: 0 3248 0 0 0 0 0 0 0 | planes 0 | 135.6s
+type 54 mult 147456: candidates 3312 tests 9591496 | nodes by k: 1 3312 0 0 0 0 0 0 0 | maximal by k: 0 3312 0 0 0 0 0 0 0 | planes 0 | 137.7s
+type 55 mult 147456: candidates 3176 tests 8811040 | nodes by k: 1 3176 0 0 0 0 0 0 0 | maximal by k: 0 3176 0 0 0 0 0 0 0 | planes 0 | 139.7s
+type 56 mult 73728: candidates 3432 tests 10287528 | nodes by k: 1 3432 32 0 0 0 0 0 0 | maximal by k: 0 3416 32 0 0 0 0 0 0 | planes 0 | 141.9s
+type 57 mult 147456: candidates 3280 tests 9395200 | nodes by k: 1 3280 0 0 0 0 0 0 0 | maximal by k: 0 3280 0 0 0 0 0 0 0 | planes 0 | 144.1s
+type 58 mult 73728: candidates 3288 tests 9454920 | nodes by k: 1 3288 1 0 0 0 0 0 0 | maximal by k: 0 3286 1 0 0 0 0 0 0 | planes 0 | 146.3s
+type 59 mult 147456: candidates 3144 tests 8645904 | nodes by k: 1 3144 0 0 0 0 0 0 0 | maximal by k: 0 3144 0 0 0 0 0 0 0 | planes 0 | 148.9s
+type 60 mult 147456: candidates 3396 tests 10072376 | nodes by k: 1 3396 0 0 0 0 0 0 0 | maximal by k: 0 3396 0 0 0 0 0 0 0 | planes 0 | 151.1s
+type 61 mult 147456: candidates 3284 tests 9414552 | nodes by k: 1 3284 0 0 0 0 0 0 0 | maximal by k: 0 3284 0 0 0 0 0 0 0 | planes 0 | 153.4s
+type 62 mult 147456: candidates 3268 tests 9323008 | nodes by k: 1 3268 0 0 0 0 0 0 0 | maximal by k: 0 3268 0 0 0 0 0 0 0 | planes 0 | 155.5s
+type 63 mult 147456: candidates 3332 tests 9698040 | nodes by k: 1 3332 0 0 0 0 0 0 0 | maximal by k: 0 3332 0 0 0 0 0 0 0 | planes 0 | 157.5s
+type 64 mult 147456: candidates 3332 tests 9644056 | nodes by k: 1 3332 0 0 0 0 0 0 0 | maximal by k: 0 3332 0 0 0 0 0 0 0 | planes 0 | 159.5s
+type 65 mult 147456: candidates 3332 tests 9678432 | nodes by k: 1 3332 0 0 0 0 0 0 0 | maximal by k: 0 3332 0 0 0 0 0 0 0 | planes 0 | 161.5s
+type 66 mult 147456: candidates 3140 tests 8619648 | nodes by k: 1 3140 0 0 0 0 0 0 0 | maximal by k: 0 3140 0 0 0 0 0 0 0 | planes 0 | 164.1s
+type 67 mult 147456: candidates 3124 tests 8522368 | nodes by k: 1 3124 0 0 0 0 0 0 0 | maximal by k: 0 3124 0 0 0 0 0 0 0 | planes 0 | 166.4s
+type 68 mult 147456: candidates 3212 tests 9018336 | nodes by k: 1 3212 0 0 0 0 0 0 0 | maximal by k: 0 3212 0 0 0 0 0 0 0 | planes 0 | 168.5s
+type 69 mult 147456: candidates 3268 tests 9339936 | nodes by k: 1 3268 1 0 0 0 0 0 0 | maximal by k: 0 3266 1 0 0 0 0 0 0 | planes 0 | 170.5s
+type 70 mult 147456: candidates 3316 tests 9595488 | nodes by k: 1 3316 1 0 0 0 0 0 0 | maximal by k: 0 3314 1 0 0 0 0 0 0 | planes 0 | 172.9s
+type 71 mult 147456: candidates 3484 tests 10579136 | nodes by k: 1 3484 0 0 0 0 0 0 0 | maximal by k: 0 3484 0 0 0 0 0 0 0 | planes 0 | 174.9s
+type 72 mult 147456: candidates 3124 tests 8525728 | nodes by k: 1 3124 0 0 0 0 0 0 0 | maximal by k: 0 3124 0 0 0 0 0 0 0 | planes 0 | 177.0s
+type 73 mult 147456: candidates 3196 tests 8929280 | nodes by k: 1 3196 0 0 0 0 0 0 0 | maximal by k: 0 3196 0 0 0 0 0 0 0 | planes 0 | 179.4s
+type 74 mult 147456: candidates 3124 tests 8528192 | nodes by k: 1 3124 0 0 0 0 0 0 0 | maximal by k: 0 3124 0 0 0 0 0 0 0 | planes 0 | 181.5s
+type 75 mult 147456: candidates 3228 tests 9101760 | nodes by k: 1 3228 0 0 0 0 0 0 0 | maximal by k: 0 3228 0 0 0 0 0 0 0 | planes 0 | 183.4s
+type 76 mult 9216: candidates 3624 tests 10817568 | nodes by k: 1 3624 132 0 0 0 0 0 0 | maximal by k: 0 3552 132 0 0 0 0 0 0 | planes 0 | 185.8s
+type 77 mult 36864: candidates 3256 tests 9071136 | nodes by k: 1 3256 64 0 0 0 0 0 0 | maximal by k: 0 3224 64 0 0 0 0 0 0 | planes 0 | 187.7s
+type 78 mult 18432: candidates 3016 tests 7586848 | nodes by k: 1 3016 0 0 0 0 0 0 0 | maximal by k: 0 3016 0 0 0 0 0 0 0 | planes 0 | 189.6s
+type 79 mult 73728: candidates 2744 tests 6517792 | nodes by k: 1 2744 0 0 0 0 0 0 0 | maximal by k: 0 2744 0 0 0 0 0 0 0 | planes 0 | 191.6s
+type 80 mult 9216: candidates 8192 tests 58720256 | nodes by k: 1 8192 0 0 0 0 0 0 0 | maximal by k: 0 8192 0 0 0 0 0 0 0 | planes 0 | 194.8s
+type 81 mult 73728: candidates 2840 tests 6945952 | nodes by k: 1 2840 0 0 0 0 0 0 0 | maximal by k: 0 2840 0 0 0 0 0 0 0 | planes 0 | 197.0s
+type 82 mult 147456: candidates 3032 tests 7939104 | nodes by k: 1 3032 0 0 0 0 0 0 0 | maximal by k: 0 3032 0 0 0 0 0 0 0 | planes 0 | 199.0s
+type 83 mult 73728: candidates 2936 tests 7394464 | nodes by k: 1 2936 0 0 0 0 0 0 0 | maximal by k: 0 2936 0 0 0 0 0 0 0 | planes 0 | 200.9s
+type 84 mult 73728: candidates 2888 tests 7171104 | nodes by k: 1 2888 0 0 0 0 0 0 0 | maximal by k: 0 2888 0 0 0 0 0 0 0 | planes 0 | 203.0s
+type 85 mult 73728: candidates 2968 tests 7577760 | nodes by k: 1 2968 0 0 0 0 0 0 0 | maximal by k: 0 2968 0 0 0 0 0 0 0 | planes 0 | 204.9s
+type 86 mult 73728: candidates 2808 tests 6790304 | nodes by k: 1 2808 0 0 0 0 0 0 0 | maximal by k: 0 2808 0 0 0 0 0 0 0 | planes 0 | 207.0s
+type 87 mult 36864: candidates 3000 tests 7529248 | nodes by k: 1 3000 0 0 0 0 0 0 0 | maximal by k: 0 3000 0 0 0 0 0 0 0 | planes 0 | 209.0s
+type 88 mult 147456: candidates 3000 tests 7739168 | nodes by k: 1 3000 0 0 0 0 0 0 0 | maximal by k: 0 3000 0 0 0 0 0 0 0 | planes 0 | 211.4s
+type 89 mult 73728: candidates 3176 tests 8724256 | nodes by k: 1 3176 0 0 0 0 0 0 0 | maximal by k: 0 3176 0 0 0 0 0 0 0 | planes 0 | 213.2s
+type 90 mult 576: candidates 7168 tests 44957696 | nodes by k: 1 7168 128 0 0 0 0 0 0 | maximal by k: 0 6912 128 0 0 0 0 0 0 | planes 0 | 216.1s
+NET k=10 maximal=1 cyclic3=120/120 rank=37 Fano=0 points: 0x91 lines: 0x91 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFHDCGIEBHGCEIFBDBDFHCEGIAAAABDFHFHDCHGCEIFBDEBIFGIEBDCHGBDFHBDFHCEGIAAAAIFBDGIEBDCHGHGCEEBIFFHDCBDFHEBIFGIEBHGCEAAAADCHGCEGIIFBDFHDCBDFHBDFHDCHGIFBDFHDCEBIFAAAAHGCEBDFHCEGIGIEBBDFHGIEBHGCEEBIFBDFHIFBDAAAAFHDCDCHGCEGIBDFHFHDCDCHGIFBDHGCECEGIGIEBAAAABDFHEBIFBDFHIFBDFHDCDCHGGIEBBDFHEBIFCEGIAAAAHGCEBDFHHGCEEBIFGIEBCEGIFHDCBDFHDCHGIFBDAAAA
+type 91 mult 576: candidates 19456 tests 331231456 | nodes by k: 1 19456 13344 224 160 112 56 16 2 | maximal by k: 0 16960 13072 32 20 0 0 0 2 | planes 2 | 222.2s
+NET k=10 maximal=1 cyclic3=66/120 rank=41 Fano=33696 points: 2592x91 lines: 2592x91 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFHDCGIEBHGBDIFCEBDFHBDFHAAAAFICDCEGIGHBEIBEGEGHCDFIBHCDFBDFHCEGIFICDAAAAHFECDCHGEGBHIBFEBHDFGDIBBDFHDCHGCEGIIGDBAAAAFICDBFIEHDBFGBEHEHFCBDFHEBIFGHBEDCHGFICDAAAAHDGBBFDIIEFCCGEHBDFHGIEBHCDFBFIEEGBHIEFCAAAAFHCDCDGIDBHGBDFHFHDCDFIBHDBFIBFECGEHGICDAAAAECHGBEGIBDFHIFCEEGHCGBEHBHDFHDGBCEFIDCIGAAAAFIBDBDFHHGBDIBEGEHFCGDIBBFDIDCHFCEGHFICEAAAA
+type 92 mult 1152: candidates 19456 tests 330704128 | nodes by k: 1 19456 7104 480 568 448 224 64 8 | maximal by k: 0 17240 6832 0 8 0 0 0 8 | planes 8 | 228.5s
+type 93 mult 4608: candidates 13824 tests 166658048 | nodes by k: 1 13824 2136 0 0 0 0 0 0 | maximal by k: 0 13392 2136 0 0 0 0 0 0 | planes 0 | 232.7s
+type 94 mult 2304: candidates 13312 tests 155058176 | nodes by k: 1 13312 0 0 0 0 0 0 0 | maximal by k: 0 13312 0 0 0 0 0 0 0 | planes 0 | 236.7s
+NET k=10 maximal=1 cyclic3=0/120 rank=41 Fano=51840 points: 0x1 4032x90 lines: 3840x81 5184x10 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFICDGHBEHFECIGDBBDFHCEGIAAAABDFHFHDCHGCEDFIBICEFEIBGGBHDBDFHBDFHCEGIAAAAIFBDGIEBHBDGEGHCFCIEDHCFBDFHEBIFGIEBHGCEAAAADCHGIDGCBFDICHFDFEBHBDFHDCHGIFBDFHDCEBIFAAAACGEHHEFBGDCIBIGEBDFHGHBEEGHCICEFHEFBBFDIAAAAFICDDBGHCDIGBDFHFICDHBDGDFIBCGEHIDGCGHBEAAAABEHFECFIBDFHIGDBDHCFGBHDBIGEFEBHECFICDIGAAAAHFECBDFHHFECFCIEEIBGGDCICHFDBEHFDBGHIGDBAAAA
+NET k=10 maximal=1 cyclic3=120/120 rank=41 Fano=51840 points: 3840x81 5184x10 lines: 0x1 4032x90 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFICDGHBEHFECIGDBBDFHCEGIAAAABDFHFHDCHGCEIBEGEFHBGCIDDIBFBDFHBDFHCEGIAAAAIFBDGIEBDGICHCDFEHCGFBHEBDFHEBIFGIEBHGCEAAAADCHGCFDHIEFCFDBIBHGDBDFHDCHGIFBDFHDCEBIFAAAAHDGBBGEICIFEGECHBDFHGHBEHCDFEFHBBGEIIEFCAAAAFICDDBGHCDIGBDFHFICDDGICIBEGHDGBCFDHGHBEAAAABEHFECFIBDFHIGDBFBHEDIBFGECHBHGDECFICDIGAAAAHFECBDFHHFECEHCGGCIDCIFEFDBIBEHFDBGHIGDBAAAA
+NET k=10 maximal=1 cyclic3=12/120 rank=41 Fano=51840 points: 3840x81 5184x10 lines: 0x1 4032x90 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFICDGHBEHFECIGDBBDFHCEGIAAAABDFHFICDHFECIGDBEBIFGHBEDCHGBDFHBDFHCEGIAAAAIGDBGHBEDCHGHFECEBIFFICDBDFHEBIFGHBEHFECAAAADCHGCEGIIGDBFICDBDFHBDFHDCHGIGDBFICDEBIFAAAAHFECBDFHCEGIGHBEBDFHGHBEHFECEBIFBDFHIGDBAAAAFICDDCHGCEGIBDFHFICDDCHGIGDBHFECCEGIGHBEAAAABDFHEBIFBDFHIGDBFICDDCHGGHBEBDFHEBIFCEGIAAAAHFECBDFHHFECEBIFGHBECEGIFICDBDFHDCHGIGDBAAAA
+NET k=10 maximal=1 cyclic3=66/120 rank=41 Fano=33696 points: 2592x91 lines: 2592x91 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFICDGHBEHFECIGDBBDFHCEGIAAAABDFHFICDIGDBHFECEBIFDCHGGHBEBDFHBDFHCEGIAAAAHFECGHBEDCHGIGDBFICDEBIFBDFHEBHGFHCEHGDCAAAADCFIGEIBCFEHIDBFBIGDBDFHDCIFIFEBGIBDEBGHAAAABGDIFDHCCHFEHECGBDFHFHCEHGDCEBHGIDBFCFEHAAAABIGDGEIBDCFIBDFHGIBDDCIFIFEBBGDIHECGCHFEAAAAEBGHFDHCBDFHHGDCEBHGFHCEGEIBBIGDIDBFDCFIAAAACFEHBDFHIFEBGIBDDCIFCHFEFDHCEBGHHECGBGDIAAAA
+NET k=10 maximal=1 cyclic3=48/120 rank=41 Fano=51840 points: 0x1 4032x90 lines: 3840x81 5184x10 canon=CCCCCCCCCCAAAABDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHBDFHAAAABDFHCEGIDCHGEBIFFICDGHBEHFECIGDBBDFHCEGIAAAABDFHFICDIGDBHFECEBIFDCHGGHBEBDFHBDFHCEGIAAAAHFECGHBEDCHGIGDBFICDEBIFBDFHEBIFFICDHFECAAAADCHGIGDBCEGIGHBEBDFHBDFHDCHGIGDBGHBEEBIFAAAABDFHHFECCEGIFICDBDFHGHBEHFECDCHGIGDBBDFHAAAAFICDEBIFCEGIBDFHFICDEBIFIGDBCEGIHFECGHBEAAAABDFHDCHGBDFHIGDBDCHGFICDGHBECEGIEBIFBDFHAAAAHFECBDFHHFECGHBEEBIFBDFHFICDCEGIDCHGIGDBAAAA
+type 95 mult 96: candidates 51200 tests 2294377472 | nodes by k: 1 51200 37696 8640 10640 8512 4256 1216 152 | maximal by k: 0 39552 33168 128 0 0 0 0 152 | planes 152 | 273.3s
+type 96 mult 9216: candidates 4040 tests 14045984 | nodes by k: 1 4040 128 0 0 0 0 0 0 | maximal by k: 0 3976 128 0 0 0 0 0 0 | planes 0 | 275.4s
+type 97 mult 36864: candidates 3912 tests 13152032 | nodes by k: 1 3912 64 0 0 0 0 0 0 | maximal by k: 0 3880 64 0 0 0 0 0 0 | planes 0 | 277.9s
+type 98 mult 9216: candidates 3976 tests 13594408 | nodes by k: 1 3976 136 0 0 0 0 0 0 | maximal by k: 0 3900 136 0 0 0 0 0 0 | planes 0 | 280.2s
+type 99 mult 18432: candidates 4104 tests 14493480 | nodes by k: 1 4104 8 0 0 0 0 0 0 | maximal by k: 0 4092 8 0 0 0 0 0 0 | planes 0 | 282.4s
+type 100 mult 24576: candidates 4184 tests 15295616 | nodes by k: 1 4184 0 0 0 0 0 0 0 | maximal by k: 0 4184 0 0 0 0 0 0 0 | planes 0 | 284.7s
+type 101 mult 36864: candidates 3912 tests 13131808 | nodes by k: 1 3912 0 0 0 0 0 0 0 | maximal by k: 0 3912 0 0 0 0 0 0 0 | planes 0 | 287.0s
+type 102 mult 73728: candidates 3880 tests 12934176 | nodes by k: 1 3880 0 0 0 0 0 0 0 | maximal by k: 0 3880 0 0 0 0 0 0 0 | planes 0 | 289.3s
+type 103 mult 73728: candidates 3976 tests 13594144 | nodes by k: 1 3976 0 0 0 0 0 0 0 | maximal by k: 0 3976 0 0 0 0 0 0 0 | planes 0 | 291.4s
+type 104 mult 73728: candidates 3976 tests 13626400 | nodes by k: 1 3976 0 0 0 0 0 0 0 | maximal by k: 0 3976 0 0 0 0 0 0 0 | planes 0 | 293.4s
+type 105 mult 36864: candidates 4168 tests 15005728 | nodes by k: 1 4168 8 0 0 0 0 0 0 | maximal by k: 0 4160 8 0 0 0 0 0 0 | planes 0 | 295.6s
+type 106 mult 12288: candidates 6264 tests 34322400 | nodes by k: 1 6264 0 0 0 0 0 0 0 | maximal by k: 0 6264 0 0 0 0 0 0 0 | planes 0 | 298.1s
+type 107 mult 18432: candidates 6400 tests 35840000 | nodes by k: 1 6400 0 0 0 0 0 0 0 | maximal by k: 0 6400 0 0 0 0 0 0 0 | planes 0 | 300.6s
+type 108 mult 36864: candidates 5400 tests 25476768 | nodes by k: 1 5400 8 0 0 0 0 0 0 | maximal by k: 0 5392 8 0 0 0 0 0 0 | planes 0 | 302.9s
+type 109 mult 36864: candidates 5112 tests 22859232 | nodes by k: 1 5112 0 0 0 0 0 0 0 | maximal by k: 0 5112 0 0 0 0 0 0 0 | planes 0 | 305.2s
+type 110 mult 36864: candidates 4928 tests 21249024 | nodes by k: 1 4928 0 0 0 0 0 0 0 | maximal by k: 0 4928 0 0 0 0 0 0 0 | planes 0 | 307.7s
+type 111 mult 12288: candidates 6296 tests 34667168 | nodes by k: 1 6296 16 0 0 0 0 0 0 | maximal by k: 0 6284 16 0 0 0 0 0 0 | planes 0 | 310.1s
+type 112 mult 18432: candidates 6016 tests 31657856 | nodes by k: 1 6016 0 0 0 0 0 0 0 | maximal by k: 0 6016 0 0 0 0 0 0 0 | planes 0 | 312.7s
+type 113 mult 36864: candidates 5088 tests 22646912 | nodes by k: 1 5088 2 0 0 0 0 0 0 | maximal by k: 0 5084 2 0 0 0 0 0 0 | planes 0 | 314.9s
+type 114 mult 73728: candidates 3976 tests 13626400 | nodes by k: 1 3976 0 0 0 0 0 0 0 | maximal by k: 0 3976 0 0 0 0 0 0 0 | planes 0 | 317.1s
+type 115 mult 36864: candidates 4168 tests 14784288 | nodes by k: 1 4168 64 0 0 0 0 0 0 | maximal by k: 0 4136 64 0 0 0 0 0 0 | planes 0 | 319.4s
+type 116 mult 36864: candidates 4168 tests 15005728 | nodes by k: 1 4168 8 0 0 0 0 0 0 | maximal by k: 0 4160 8 0 0 0 0 0 0 | planes 0 | 321.6s
+type 117 mult 18432: candidates 4360 tests 16224032 | nodes by k: 1 4360 66 0 0 0 0 0 0 | maximal by k: 0 4324 66 0 0 0 0 0 0 | planes 0 | 323.8s
+type 118 mult 73728: candidates 3976 tests 13594144 | nodes by k: 1 3976 0 0 0 0 0 0 0 | maximal by k: 0 3976 0 0 0 0 0 0 0 | planes 0 | 325.9s
+type 119 mult 73728: candidates 3880 tests 12934176 | nodes by k: 1 3880 0 0 0 0 0 0 0 | maximal by k: 0 3880 0 0 0 0 0 0 0 | planes 0 | 328.0s
+type 120 mult 36864: candidates 3912 tests 13131808 | nodes by k: 1 3912 8 0 0 0 0 0 0 | maximal by k: 0 3904 8 0 0 0 0 0 0 | planes 0 | 330.2s
+type 121 mult 9216: candidates 4296 tests 15743776 | nodes by k: 1 4296 128 0 0 0 0 0 0 | maximal by k: 0 4232 128 0 0 0 0 0 0 | planes 0 | 332.3s
+type 122 mult 9216: candidates 4232 tests 15259424 | nodes by k: 1 4232 4 0 0 0 0 0 0 | maximal by k: 0 4224 4 0 0 0 0 0 0 | planes 0 | 334.5s
+type 123 mult 1536: candidates 3872 tests 13003136 | nodes by k: 1 3872 0 0 0 0 0 0 0 | maximal by k: 0 3872 0 0 0 0 0 0 0 | planes 0 | 336.6s
+type 124 mult 18432: candidates 4480 tests 17524608 | nodes by k: 1 4480 0 0 0 0 0 0 0 | maximal by k: 0 4480 0 0 0 0 0 0 0 | planes 0 | 338.6s
+type 125 mult 36864: candidates 5024 tests 22069888 | nodes by k: 1 5024 0 0 0 0 0 0 0 | maximal by k: 0 5024 0 0 0 0 0 0 0 | planes 0 | 340.8s
+type 126 mult 18432: candidates 6528 tests 37287936 | nodes by k: 1 6528 0 0 0 0 0 0 0 | maximal by k: 0 6528 0 0 0 0 0 0 0 | planes 0 | 343.3s
+type 127 mult 73728: candidates 5336 tests 24870784 | nodes by k: 1 5336 0 0 0 0 0 0 0 | maximal by k: 0 5336 0 0 0 0 0 0 0 | planes 0 | 345.5s
+type 128 mult 4608: candidates 6688 tests 39076224 | nodes by k: 1 6688 16 0 0 0 0 0 0 | maximal by k: 0 6656 16 0 0 0 0 0 0 | planes 0 | 347.8s
+type 129 mult 147456: candidates 3424 tests 10239480 | nodes by k: 1 3424 0 0 0 0 0 0 0 | maximal by k: 0 3424 0 0 0 0 0 0 0 | planes 0 | 350.1s
+type 130 mult 73728: candidates 3712 tests 12052632 | nodes by k: 1 3712 0 0 0 0 0 0 0 | maximal by k: 0 3712 0 0 0 0 0 0 0 | planes 0 | 352.2s
+type 131 mult 36864: candidates 3624 tests 11450648 | nodes by k: 1 3624 0 0 0 0 0 0 0 | maximal by k: 0 3624 0 0 0 0 0 0 0 | planes 0 | 354.5s
+type 132 mult 18432: candidates 4504 tests 17676536 | nodes by k: 1 4504 0 0 0 0 0 0 0 | maximal by k: 0 4504 0 0 0 0 0 0 0 | planes 0 | 356.8s
+type 133 mult 18432: candidates 4344 tests 16511544 | nodes by k: 1 4344 0 0 0 0 0 0 0 | maximal by k: 0 4344 0 0 0 0 0 0 0 | planes 0 | 358.9s
+type 134 mult 36864: candidates 3368 tests 9870424 | nodes by k: 1 3368 2 0 0 0 0 0 0 | maximal by k: 0 3364 2 0 0 0 0 0 0 | planes 0 | 360.9s
+type 135 mult 147456: candidates 3600 tests 11314712 | nodes by k: 1 3600 0 0 0 0 0 0 0 | maximal by k: 0 3600 0 0 0 0 0 0 0 | planes 0 | 363.1s
+type 136 mult 73728: candidates 3344 tests 9764024 | nodes by k: 1 3344 0 0 0 0 0 0 0 | maximal by k: 0 3344 0 0 0 0 0 0 0 | planes 0 | 365.7s
+type 137 mult 147456: candidates 3432 tests 10296200 | nodes by k: 1 3432 0 0 0 0 0 0 0 | maximal by k: 0 3432 0 0 0 0 0 0 0 | planes 0 | 367.8s
+type 138 mult 73728: candidates 3760 tests 12359960 | nodes by k: 1 3760 0 0 0 0 0 0 0 | maximal by k: 0 3760 0 0 0 0 0 0 0 | planes 0 | 370.2s
+type 139 mult 73728: candidates 3688 tests 11894168 | nodes by k: 1 3688 0 0 0 0 0 0 0 | maximal by k: 0 3688 0 0 0 0 0 0 0 | planes 0 | 372.8s
+type 140 mult 147456: candidates 3496 tests 10674984 | nodes by k: 1 3496 0 0 0 0 0 0 0 | maximal by k: 0 3496 0 0 0 0 0 0 0 | planes 0 | 374.9s
+type 141 mult 147456: candidates 3352 tests 9823496 | nodes by k: 1 3352 0 0 0 0 0 0 0 | maximal by k: 0 3352 0 0 0 0 0 0 0 | planes 0 | 377.0s
+type 142 mult 73728: candidates 3336 tests 9719224 | nodes by k: 1 3336 0 0 0 0 0 0 0 | maximal by k: 0 3336 0 0 0 0 0 0 0 | planes 0 | 379.1s
+type 143 mult 147456: candidates 3736 tests 12180680 | nodes by k: 1 3736 0 0 0 0 0 0 0 | maximal by k: 0 3736 0 0 0 0 0 0 0 | planes 0 | 381.1s
+type 144 mult 36864: candidates 3912 tests 13389624 | nodes by k: 1 3912 4 0 0 0 0 0 0 | maximal by k: 0 3904 4 0 0 0 0 0 0 | planes 0 | 384.3s
+type 145 mult 147456: candidates 3592 tests 11265544 | nodes by k: 1 3592 0 0 0 0 0 0 0 | maximal by k: 0 3592 0 0 0 0 0 0 0 | planes 0 | 386.7s
+type 146 mult 73728: candidates 3272 tests 9356216 | nodes by k: 1 3272 0 0 0 0 0 0 0 | maximal by k: 0 3272 0 0 0 0 0 0 0 | planes 0 | 388.8s
+type 147 mult 147456: candidates 3320 tests 9637832 | nodes by k: 1 3320 32 0 0 0 0 0 0 | maximal by k: 0 3304 32 0 0 0 0 0 0 | planes 0 | 391.0s
+type 148 mult 147456: candidates 3608 tests 11364840 | nodes by k: 1 3608 0 0 0 0 0 0 0 | maximal by k: 0 3608 0 0 0 0 0 0 0 | planes 0 | 393.4s
+type 149 mult 73728: candidates 3288 tests 9459000 | nodes by k: 1 3288 0 0 0 0 0 0 0 | maximal by k: 0 3288 0 0 0 0 0 0 0 | planes 0 | 396.7s
+type 150 mult 147456: candidates 3384 tests 9995624 | nodes by k: 1 3384 0 0 0 0 0 0 0 | maximal by k: 0 3384 0 0 0 0 0 0 0 | planes 0 | 400.5s
+type 151 mult 73728: candidates 3720 tests 12094936 | nodes by k: 1 3720 2 0 0 0 0 0 0 | maximal by k: 0 3716 2 0 0 0 0 0 0 | planes 0 | 403.5s
+type 152 mult 73728: candidates 3608 tests 11389592 | nodes by k: 1 3608 0 0 0 0 0 0 0 | maximal by k: 0 3608 0 0 0 0 0 0 0 | planes 0 | 405.7s
+type 153 mult 147456: candidates 3736 tests 12203208 | nodes by k: 1 3736 32 0 0 0 0 0 0 | maximal by k: 0 3720 32 0 0 0 0 0 0 | planes 0 | 408.0s
+type 154 mult 73728: candidates 3568 tests 11134648 | nodes by k: 1 3568 0 0 0 0 0 0 0 | maximal by k: 0 3568 0 0 0 0 0 0 0 | planes 0 | 410.3s
+type 155 mult 9216: candidates 5016 tests 21892256 | nodes by k: 1 5016 16 0 0 0 0 0 0 | maximal by k: 0 4984 16 0 0 0 0 0 0 | planes 0 | 412.6s
+type 156 mult 36864: candidates 3368 tests 9924632 | nodes by k: 1 3368 0 0 0 0 0 0 0 | maximal by k: 0 3368 0 0 0 0 0 0 0 | planes 0 | 414.7s
+type 157 mult 147456: candidates 3264 tests 9308056 | nodes by k: 1 3264 1 0 0 0 0 0 0 | maximal by k: 0 3262 1 0 0 0 0 0 0 | planes 0 | 416.8s
+type 158 mult 73728: candidates 3920 tests 13429432 | nodes by k: 1 3920 0 0 0 0 0 0 0 | maximal by k: 0 3920 0 0 0 0 0 0 0 | planes 0 | 418.8s
+type 159 mult 147456: candidates 3512 tests 10779848 | nodes by k: 1 3512 0 0 0 0 0 0 0 | maximal by k: 0 3512 0 0 0 0 0 0 0 | planes 0 | 420.9s
+type 160 mult 18432: candidates 4472 tests 17498936 | nodes by k: 1 4472 0 0 0 0 0 0 0 | maximal by k: 0 4472 0 0 0 0 0 0 0 | planes 0 | 423.1s
+type 161 mult 73728: candidates 3872 tests 13114808 | nodes by k: 1 3872 0 0 0 0 0 0 0 | maximal by k: 0 3872 0 0 0 0 0 0 0 | planes 0 | 425.1s
+type 162 mult 73728: candidates 3664 tests 11745976 | nodes by k: 1 3664 0 0 0 0 0 0 0 | maximal by k: 0 3664 0 0 0 0 0 0 0 | planes 0 | 427.4s
+type 163 mult 147456: candidates 3576 tests 11170888 | nodes by k: 1 3576 32 0 0 0 0 0 0 | maximal by k: 0 3560 32 0 0 0 0 0 0 | planes 0 | 429.3s
+type 164 mult 36864: candidates 3544 tests 10988376 | nodes by k: 1 3544 0 0 0 0 0 0 0 | maximal by k: 0 3544 0 0 0 0 0 0 0 | planes 0 | 431.3s
+type 165 mult 147456: candidates 3376 tests 9961336 | nodes by k: 1 3376 0 0 0 0 0 0 0 | maximal by k: 0 3376 0 0 0 0 0 0 0 | planes 0 | 433.2s
+type 166 mult 36864: candidates 4488 tests 17624376 | nodes by k: 1 4488 0 0 0 0 0 0 0 | maximal by k: 0 4488 0 0 0 0 0 0 0 | planes 0 | 435.3s
+type 167 mult 73728: candidates 3760 tests 12367896 | nodes by k: 1 3760 0 0 0 0 0 0 0 | maximal by k: 0 3760 0 0 0 0 0 0 0 | planes 0 | 437.5s
+type 168 mult 73728: candidates 3504 tests 10733624 | nodes by k: 1 3504 0 0 0 0 0 0 0 | maximal by k: 0 3504 0 0 0 0 0 0 0 | planes 0 | 439.5s
+type 169 mult 147456: candidates 3368 tests 9915560 | nodes by k: 1 3368 32 0 0 0 0 0 0 | maximal by k: 0 3352 32 0 0 0 0 0 0 | planes 0 | 441.6s
+type 170 mult 36864: candidates 3416 tests 10210392 | nodes by k: 1 3416 0 0 0 0 0 0 0 | maximal by k: 0 3416 0 0 0 0 0 0 0 | planes 0 | 443.6s
+type 171 mult 9216: candidates 4824 tests 20362104 | nodes by k: 1 4824 0 0 0 0 0 0 0 | maximal by k: 0 4824 0 0 0 0 0 0 0 | planes 0 | 445.8s
+type 172 mult 36864: candidates 4456 tests 17370744 | nodes by k: 1 4456 0 0 0 0 0 0 0 | maximal by k: 0 4456 0 0 0 0 0 0 0 | planes 0 | 447.9s
+type 173 mult 73728: candidates 3568 tests 11137976 | nodes by k: 1 3568 0 0 0 0 0 0 0 | maximal by k: 0 3568 0 0 0 0 0 0 0 | planes 0 | 450.1s
+type 174 mult 73728: candidates 3944 tests 13567456 | nodes by k: 1 3944 0 0 0 0 0 0 0 | maximal by k: 0 3944 0 0 0 0 0 0 0 | planes 0 | 452.1s
+type 175 mult 73728: candidates 3520 tests 10829056 | nodes by k: 1 3520 0 0 0 0 0 0 0 | maximal by k: 0 3520 0 0 0 0 0 0 0 | planes 0 | 454.2s
+type 176 mult 9216: candidates 4440 tests 17249400 | nodes by k: 1 4440 0 0 0 0 0 0 0 | maximal by k: 0 4440 0 0 0 0 0 0 0 | planes 0 | 456.4s
+type 177 mult 36864: candidates 3464 tests 10443288 | nodes by k: 1 3464 2 0 0 0 0 0 0 | maximal by k: 0 3460 2 0 0 0 0 0 0 | planes 0 | 458.5s
+type 178 mult 36864: candidates 3496 tests 10692216 | nodes by k: 1 3496 0 0 0 0 0 0 0 | maximal by k: 0 3496 0 0 0 0 0 0 0 | planes 0 | 460.8s
+type 179 mult 73728: candidates 3616 tests 11437496 | nodes by k: 1 3616 0 0 0 0 0 0 0 | maximal by k: 0 3616 0 0 0 0 0 0 0 | planes 0 | 463.0s
+type 180 mult 36864: candidates 3400 tests 9941792 | nodes by k: 1 3400 4 0 0 0 0 0 0 | maximal by k: 0 3392 4 0 0 0 0 0 0 | planes 0 | 465.0s
+type 181 mult 36864: candidates 3368 tests 9864480 | nodes by k: 1 3368 0 0 0 0 0 0 0 | maximal by k: 0 3368 0 0 0 0 0 0 0 | planes 0 | 467.1s
+type 182 mult 73728: candidates 3976 tests 13795232 | nodes by k: 1 3976 0 0 0 0 0 0 0 | maximal by k: 0 3976 0 0 0 0 0 0 0 | planes 0 | 469.4s
+type 183 mult 73728: candidates 3872 tests 13017248 | nodes by k: 1 3872 0 0 0 0 0 0 0 | maximal by k: 0 3872 0 0 0 0 0 0 0 | planes 0 | 472.1s
+type 184 mult 73728: candidates 3488 tests 10626968 | nodes by k: 1 3488 0 0 0 0 0 0 0 | maximal by k: 0 3488 0 0 0 0 0 0 0 | planes 0 | 474.2s
+type 185 mult 36864: candidates 3544 tests 10713248 | nodes by k: 1 3544 2 0 0 0 0 0 0 | maximal by k: 0 3540 2 0 0 0 0 0 0 | planes 0 | 476.3s
+type 186 mult 73728: candidates 3496 tests 10666272 | nodes by k: 1 3496 0 0 0 0 0 0 0 | maximal by k: 0 3496 0 0 0 0 0 0 0 | planes 0 | 478.7s
+type 187 mult 36864: candidates 3704 tests 11976224 | nodes by k: 1 3704 0 0 0 0 0 0 0 | maximal by k: 0 3704 0 0 0 0 0 0 0 | planes 0 | 480.9s
+type 188 mult 73728: candidates 3896 tests 13227808 | nodes by k: 1 3896 0 0 0 0 0 0 0 | maximal by k: 0 3896 0 0 0 0 0 0 0 | planes 0 | 483.1s
+type 189 mult 73728: candidates 3512 tests 10741600 | nodes by k: 1 3512 0 0 0 0 0 0 0 | maximal by k: 0 3512 0 0 0 0 0 0 0 | planes 0 | 485.3s
+type 190 mult 73728: candidates 3264 tests 9297792 | nodes by k: 1 3264 0 0 0 0 0 0 0 | maximal by k: 0 3264 0 0 0 0 0 0 0 | planes 0 | 487.3s
+type 191 mult 73728: candidates 3880 tests 13110720 | nodes by k: 1 3880 0 0 0 0 0 0 0 | maximal by k: 0 3880 0 0 0 0 0 0 0 | planes 0 | 489.5s
+type 192 mult 73728: candidates 3328 tests 9662112 | nodes by k: 1 3328 0 0 0 0 0 0 0 | maximal by k: 0 3328 0 0 0 0 0 0 0 | planes 0 | 491.8s
+type 193 mult 73728: candidates 3384 tests 9994464 | nodes by k: 1 3384 0 0 0 0 0 0 0 | maximal by k: 0 3384 0 0 0 0 0 0 0 | planes 0 | 493.9s
+type 194 mult 18432: candidates 7360 tests 47347712 | nodes by k: 1 7360 0 0 0 0 0 0 0 | maximal by k: 0 7360 0 0 0 0 0 0 0 | planes 0 | 496.6s
+type 195 mult 18432: candidates 7424 tests 48226304 | nodes by k: 1 7424 0 0 0 0 0 0 0 | maximal by k: 0 7424 0 0 0 0 0 0 0 | planes 0 | 499.4s
+type 196 mult 36864: candidates 4928 tests 20756480 | nodes by k: 1 4928 4 0 0 0 0 0 0 | maximal by k: 0 4920 4 0 0 0 0 0 0 | planes 0 | 501.7s
+type 197 mult 18432: candidates 5120 tests 22433792 | nodes by k: 1 5120 0 0 0 0 0 0 0 | maximal by k: 0 5120 0 0 0 0 0 0 0 | planes 0 | 503.8s
+type 198 mult 9216: candidates 10240 tests 91750400 | nodes by k: 1 10240 0 0 0 0 0 0 0 | maximal by k: 0 10240 0 0 0 0 0 0 0 | planes 0 | 507.1s
+type 199 mult 1152: candidates 13312 tests 155058304 | nodes by k: 1 13312 672 0 0 0 0 0 0 | maximal by k: 0 12864 672 0 0 0 0 0 0 | planes 0 | 511.4s
+type 200 mult 18432: candidates 4480 tests 17297408 | nodes by k: 1 4480 0 0 0 0 0 0 0 | maximal by k: 0 4480 0 0 0 0 0 0 0 | planes 0 | 513.5s
+type 201 mult 18432: candidates 6272 tests 34037760 | nodes by k: 1 6272 0 0 0 0 0 0 0 | maximal by k: 0 6272 0 0 0 0 0 0 0 | planes 0 | 516.1s
+type 202 mult 18432: candidates 3784 tests 12404512 | nodes by k: 1 3784 0 0 0 0 0 0 0 | maximal by k: 0 3784 0 0 0 0 0 0 0 | planes 0 | 518.3s
+type 203 mult 9216: candidates 3112 tests 8403488 | nodes by k: 1 3112 8 0 0 0 0 0 0 | maximal by k: 0 3096 8 0 0 0 0 0 0 | planes 0 | 520.4s
+type 204 mult 36864: candidates 2872 tests 7155744 | nodes by k: 1 2872 0 0 0 0 0 0 0 | maximal by k: 0 2872 0 0 0 0 0 0 0 | planes 0 | 522.4s
+type 205 mult 9216: candidates 3640 tests 11512224 | nodes by k: 1 3640 0 0 0 0 0 0 0 | maximal by k: 0 3640 0 0 0 0 0 0 0 | planes 0 | 524.7s
+type 206 mult 73728: candidates 3864 tests 13018272 | nodes by k: 1 3864 0 0 0 0 0 0 0 | maximal by k: 0 3864 0 0 0 0 0 0 0 | planes 0 | 526.9s
+type 207 mult 9216: candidates 4056 tests 14301600 | nodes by k: 1 4056 16 0 0 0 0 0 0 | maximal by k: 0 4024 16 0 0 0 0 0 0 | planes 0 | 529.2s
+type 208 mult 9216: candidates 3704 tests 11940512 | nodes by k: 1 3704 0 0 0 0 0 0 0 | maximal by k: 0 3704 0 0 0 0 0 0 0 | planes 0 | 531.3s
+type 209 mult 9216: candidates 3368 tests 9885728 | nodes by k: 1 3368 20 0 0 0 0 0 0 | maximal by k: 0 3328 20 0 0 0 0 0 0 | planes 0 | 533.3s
+type 210 mult 36864: candidates 2744 tests 6504480 | nodes by k: 1 2744 0 0 0 0 0 0 0 | maximal by k: 0 2744 0 0 0 0 0 0 0 | planes 0 | 535.3s
+type 211 mult 9216: candidates 3192 tests 8757152 | nodes by k: 1 3192 0 0 0 0 0 0 0 | maximal by k: 0 3192 0 0 0 0 0 0 0 | planes 0 | 537.5s
+type 212 mult 36864: candidates 3576 tests 11003424 | nodes by k: 1 3576 0 0 0 0 0 0 0 | maximal by k: 0 3576 0 0 0 0 0 0 0 | planes 0 | 539.6s
+type 213 mult 73728: candidates 3528 tests 10861216 | nodes by k: 1 3528 0 0 0 0 0 0 0 | maximal by k: 0 3528 0 0 0 0 0 0 0 | planes 0 | 541.8s
+type 214 mult 18432: candidates 9216 tests 74317824 | nodes by k: 1 9216 0 0 0 0 0 0 0 | maximal by k: 0 9216 0 0 0 0 0 0 0 | planes 0 | 544.7s
+type 215 mult 36864: candidates 3256 tests 9071136 | nodes by k: 1 3256 512 0 0 0 0 0 0 | maximal by k: 0 3192 512 0 0 0 0 0 0 | planes 0 | 546.8s
+type 216 mult 18432: candidates 8448 tests 62373888 | nodes by k: 1 8448 260 0 0 0 0 0 0 | maximal by k: 0 8312 260 0 0 0 0 0 0 | planes 0 | 549.5s
+type 217 mult 18432: candidates 3720 tests 11988512 | nodes by k: 1 3720 0 0 0 0 0 0 0 | maximal by k: 0 3720 0 0 0 0 0 0 0 | planes 0 | 551.9s
+type 218 mult 36864: candidates 3192 tests 8832800 | nodes by k: 1 3192 16 0 0 0 0 0 0 | maximal by k: 0 3176 16 0 0 0 0 0 0 | planes 0 | 554.3s
+type 219 mult 73728: candidates 2888 tests 7171104 | nodes by k: 1 2888 0 0 0 0 0 0 0 | maximal by k: 0 2888 0 0 0 0 0 0 0 | planes 0 | 556.3s
+type 220 mult 73728: candidates 3192 tests 8713760 | nodes by k: 1 3192 0 0 0 0 0 0 0 | maximal by k: 0 3192 0 0 0 0 0 0 0 | planes 0 | 558.4s
+type 221 mult 73728: candidates 3176 tests 8724256 | nodes by k: 1 3176 8 0 0 0 0 0 0 | maximal by k: 0 3168 8 0 0 0 0 0 0 | planes 0 | 560.4s
+type 222 mult 147456: candidates 3704 tests 11934464 | nodes by k: 1 3704 0 0 0 0 0 0 0 | maximal by k: 0 3704 0 0 0 0 0 0 0 | planes 0 | 562.9s
+type 223 mult 73728: candidates 3408 tests 10129824 | nodes by k: 1 3408 0 0 0 0 0 0 0 | maximal by k: 0 3408 0 0 0 0 0 0 0 | planes 0 | 565.0s
+type 224 mult 18432: candidates 4072 tests 14432032 | nodes by k: 1 4072 0 0 0 0 0 0 0 | maximal by k: 0 4072 0 0 0 0 0 0 0 | planes 0 | 567.1s
+type 225 mult 147456: candidates 3528 tests 10821056 | nodes by k: 1 3528 0 0 0 0 0 0 0 | maximal by k: 0 3528 0 0 0 0 0 0 0 | planes 0 | 569.0s
+type 226 mult 36864: candidates 3736 tests 12097696 | nodes by k: 1 3736 0 0 0 0 0 0 0 | maximal by k: 0 3736 0 0 0 0 0 0 0 | planes 0 | 571.1s
+type 227 mult 73728: candidates 3432 tests 10240576 | nodes by k: 1 3432 0 0 0 0 0 0 0 | maximal by k: 0 3432 0 0 0 0 0 0 0 | planes 0 | 573.3s
+type 228 mult 4608: candidates 8960 tests 69845008 | nodes by k: 1 8960 80 0 0 0 0 0 0 | maximal by k: 0 8816 80 0 0 0 0 0 0 | planes 0 | 576.3s
+type 229 mult 36864: candidates 3992 tests 13854880 | nodes by k: 1 3992 2 0 0 0 0 0 0 | maximal by k: 0 3988 2 0 0 0 0 0 0 | planes 0 | 578.4s
+type 230 mult 18432: candidates 4328 tests 16189472 | nodes by k: 1 4328 0 0 0 0 0 0 0 | maximal by k: 0 4328 0 0 0 0 0 0 0 | planes 0 | 580.5s
+type 231 mult 9216: candidates 9472 tests 78102576 | nodes by k: 1 9472 80 0 0 0 0 0 0 | maximal by k: 0 9360 80 0 0 0 0 0 0 | planes 0 | 583.6s
+type 232 mult 4608: candidates 8960 tests 69844992 | nodes by k: 1 8960 72 0 0 0 0 0 0 | maximal by k: 0 8816 72 0 0 0 0 0 0 | planes 0 | 586.5s
+type 233 mult 147456: candidates 3480 tests 10565728 | nodes by k: 1 3480 0 0 0 0 0 0 0 | maximal by k: 0 3480 0 0 0 0 0 0 0 | planes 0 | 588.6s
+type 234 mult 147456: candidates 3640 tests 11544064 | nodes by k: 1 3640 0 0 0 0 0 0 0 | maximal by k: 0 3640 0 0 0 0 0 0 0 | planes 0 | 590.9s
+type 235 mult 36864: candidates 3368 tests 9864736 | nodes by k: 1 3368 0 0 0 0 0 0 0 | maximal by k: 0 3368 0 0 0 0 0 0 0 | planes 0 | 593.1s
+type 236 mult 73728: candidates 3400 tests 10064992 | nodes by k: 1 3400 0 0 0 0 0 0 0 | maximal by k: 0 3400 0 0 0 0 0 0 0 | planes 0 | 595.1s
+type 237 mult 147456: candidates 3512 tests 10706144 | nodes by k: 1 3512 0 0 0 0 0 0 0 | maximal by k: 0 3512 0 0 0 0 0 0 0 | planes 0 | 597.2s
+type 238 mult 36864: candidates 3928 tests 13418016 | nodes by k: 1 3928 0 0 0 0 0 0 0 | maximal by k: 0 3928 0 0 0 0 0 0 0 | planes 0 | 599.4s
+type 239 mult 73728: candidates 3432 tests 10280992 | nodes by k: 1 3432 0 0 0 0 0 0 0 | maximal by k: 0 3432 0 0 0 0 0 0 0 | planes 0 | 601.4s
+type 240 mult 73728: candidates 3528 tests 10855392 | nodes by k: 1 3528 0 0 0 0 0 0 0 | maximal by k: 0 3528 0 0 0 0 0 0 0 | planes 0 | 603.4s
+type 241 mult 73728: candidates 3456 tests 10425632 | nodes by k: 1 3456 0 0 0 0 0 0 0 | maximal by k: 0 3456 0 0 0 0 0 0 0 | planes 0 | 605.9s
+type 242 mult 9216: candidates 3576 tests 11067552 | nodes by k: 1 3576 0 0 0 0 0 0 0 | maximal by k: 0 3576 0 0 0 0 0 0 0 | planes 0 | 608.1s
+type 243 mult 2304: candidates 5120 tests 22937600 | nodes by k: 1 5120 48 0 0 0 0 0 0 | maximal by k: 0 5024 48 0 0 0 0 0 0 | planes 0 | 610.2s
+type 244 mult 73728: candidates 3376 tests 9953440 | nodes by k: 1 3376 0 0 0 0 0 0 0 | maximal by k: 0 3376 0 0 0 0 0 0 0 | planes 0 | 612.4s
+type 245 mult 147456: candidates 3896 tests 13244384 | nodes by k: 1 3896 0 0 0 0 0 0 0 | maximal by k: 0 3896 0 0 0 0 0 0 0 | planes 0 | 614.4s
+type 246 mult 147456: candidates 3544 tests 10954336 | nodes by k: 1 3544 0 0 0 0 0 0 0 | maximal by k: 0 3544 0 0 0 0 0 0 0 | planes 0 | 616.4s
+type 247 mult 73728: candidates 3760 tests 12322976 | nodes by k: 1 3760 2 0 0 0 0 0 0 | maximal by k: 0 3756 2 0 0 0 0 0 0 | planes 0 | 618.7s
+type 248 mult 73728: candidates 3688 tests 11817408 | nodes by k: 1 3688 0 0 0 0 0 0 0 | maximal by k: 0 3688 0 0 0 0 0 0 0 | planes 0 | 620.9s
+type 249 mult 73728: candidates 3528 tests 10857696 | nodes by k: 1 3528 0 0 0 0 0 0 0 | maximal by k: 0 3528 0 0 0 0 0 0 0 | planes 0 | 623.0s
+type 250 mult 73728: candidates 3352 tests 9823264 | nodes by k: 1 3352 0 0 0 0 0 0 0 | maximal by k: 0 3352 0 0 0 0 0 0 0 | planes 0 | 625.0s
+type 251 mult 73728: candidates 3304 tests 9504832 | nodes by k: 1 3304 0 0 0 0 0 0 0 | maximal by k: 0 3304 0 0 0 0 0 0 0 | planes 0 | 627.1s
+type 252 mult 36864: candidates 3400 tests 9980960 | nodes by k: 1 3400 0 0 0 0 0 0 0 | maximal by k: 0 3400 0 0 0 0 0 0 0 | planes 0 | 629.4s
+type 253 mult 73728: candidates 3528 tests 10856288 | nodes by k: 1 3528 0 0 0 0 0 0 0 | maximal by k: 0 3528 0 0 0 0 0 0 0 | planes 0 | 631.5s
+type 254 mult 73728: candidates 3760 tests 12311680 | nodes by k: 1 3760 0 0 0 0 0 0 0 | maximal by k: 0 3760 0 0 0 0 0 0 0 | planes 0 | 633.5s
+type 255 mult 73728: candidates 3472 tests 10485408 | nodes by k: 1 3472 2 0 0 0 0 0 0 | maximal by k: 0 3468 2 0 0 0 0 0 0 | planes 0 | 635.5s
+type 256 mult 147456: candidates 3464 tests 10480608 | nodes by k: 1 3464 0 0 0 0 0 0 0 | maximal by k: 0 3464 0 0 0 0 0 0 0 | planes 0 | 637.7s
+type 257 mult 147456: candidates 3416 tests 10195808 | nodes by k: 1 3416 0 0 0 0 0 0 0 | maximal by k: 0 3416 0 0 0 0 0 0 0 | planes 0 | 639.6s
+type 258 mult 73728: candidates 6784 tests 40208384 | nodes by k: 1 6784 0 0 0 0 0 0 0 | maximal by k: 0 6784 0 0 0 0 0 0 0 | planes 0 | 642.0s
+type 259 mult 36864: candidates 5888 tests 30298112 | nodes by k: 1 5888 0 0 0 0 0 0 0 | maximal by k: 0 5888 0 0 0 0 0 0 0 | planes 0 | 644.4s
+type 260 mult 147456: candidates 3688 tests 11857728 | nodes by k: 1 3688 0 0 0 0 0 0 0 | maximal by k: 0 3688 0 0 0 0 0 0 0 | planes 0 | 646.5s
+type 261 mult 36864: candidates 3672 tests 11759264 | nodes by k: 1 3672 0 0 0 0 0 0 0 | maximal by k: 0 3672 0 0 0 0 0 0 0 | planes 0 | 648.6s
+type 262 mult 73728: candidates 6784 tests 40208384 | nodes by k: 1 6784 0 0 0 0 0 0 0 | maximal by k: 0 6784 0 0 0 0 0 0 0 | planes 0 | 651.3s
+type 263 mult 36864: candidates 5888 tests 30298112 | nodes by k: 1 5888 0 0 0 0 0 0 0 | maximal by k: 0 5888 0 0 0 0 0 0 0 | planes 0 | 653.6s
+type 264 mult 147456: candidates 3272 tests 9341408 | nodes by k: 1 3272 0 0 0 0 0 0 0 | maximal by k: 0 3272 0 0 0 0 0 0 0 | planes 0 | 655.5s
+type 265 mult 73728: candidates 3120 tests 8514304 | nodes by k: 1 3120 0 0 0 0 0 0 0 | maximal by k: 0 3120 0 0 0 0 0 0 0 | planes 0 | 657.6s
+type 266 mult 36864: candidates 6144 tests 33030144 | nodes by k: 1 6144 0 0 0 0 0 0 0 | maximal by k: 0 6144 0 0 0 0 0 0 0 | planes 0 | 659.9s
+type 267 mult 36864: candidates 6144 tests 33030144 | nodes by k: 1 6144 0 0 0 0 0 0 0 | maximal by k: 0 6144 0 0 0 0 0 0 0 | planes 0 | 662.2s
+type 268 mult 36864: candidates 6080 tests 32217088 | nodes by k: 1 6080 0 0 0 0 0 0 0 | maximal by k: 0 6080 0 0 0 0 0 0 0 | planes 0 | 664.7s
+type 269 mult 18432: candidates 4296 tests 16035364 | nodes by k: 1 4296 8 0 0 0 0 0 0 | maximal by k: 0 4284 8 0 0 0 0 0 0 | planes 0 | 667.1s
+type 270 mult 9216: candidates 4952 tests 21351840 | nodes by k: 1 4952 16 0 0 0 0 0 0 | maximal by k: 0 4920 16 0 0 0 0 0 0 | planes 0 | 669.3s
+type 271 mult 73728: candidates 3360 tests 9856032 | nodes by k: 1 3360 0 0 0 0 0 0 0 | maximal by k: 0 3360 0 0 0 0 0 0 0 | planes 0 | 671.3s
+type 272 mult 73728: candidates 3928 tests 13462176 | nodes by k: 1 3928 0 0 0 0 0 0 0 | maximal by k: 0 3928 0 0 0 0 0 0 0 | planes 0 | 673.6s
+type 273 mult 147456: candidates 3544 tests 10936288 | nodes by k: 1 3544 0 0 0 0 0 0 0 | maximal by k: 0 3544 0 0 0 0 0 0 0 | planes 0 | 675.6s
+type 274 mult 36864: candidates 7424 tests 48226304 | nodes by k: 1 7424 0 0 0 0 0 0 0 | maximal by k: 0 7424 0 0 0 0 0 0 0 | planes 0 | 678.4s
+type 275 mult 18432: candidates 7424 tests 48226304 | nodes by k: 1 7424 0 0 0 0 0 0 0 | maximal by k: 0 7424 0 0 0 0 0 0 0 | planes 0 | 681.1s
+type 276 mult 73728: candidates 6848 tests 40957952 | nodes by k: 1 6848 0 0 0 0 0 0 0 | maximal by k: 0 6848 0 0 0 0 0 0 0 | planes 0 | 683.6s
+type 277 mult 4608: candidates 11776 tests 121339904 | nodes by k: 1 11776 48 0 0 0 0 0 0 | maximal by k: 0 11680 48 0 0 0 0 0 0 | planes 0 | 687.5s
+type 278 mult 73728: candidates 3752 tests 12249184 | nodes by k: 1 3752 0 0 0 0 0 0 0 | maximal by k: 0 3752 0 0 0 0 0 0 0 | planes 0 | 689.6s
+type 279 mult 36864: candidates 3672 tests 11669024 | nodes by k: 1 3672 0 0 0 0 0 0 0 | maximal by k: 0 3672 0 0 0 0 0 0 0 | planes 0 | 691.8s
+type 280 mult 18432: candidates 7360 tests 47347712 | nodes by k: 1 7360 0 0 0 0 0 0 0 | maximal by k: 0 7360 0 0 0 0 0 0 0 | planes 0 | 694.4s
+type 281 mult 9216: candidates 7936 tests 54444064 | nodes by k: 1 7936 48 0 0 0 0 0 0 | maximal by k: 0 7872 48 0 0 0 0 0 0 | planes 0 | 697.2s
+type 282 mult 1152: candidates 13312 tests 155062784 | nodes by k: 1 13312 1504 320 0 0 0 0 0 | maximal by k: 0 12480 544 320 0 0 0 0 0 | planes 0 | 701.3s
+type 283 mult 2304: candidates 13312 tests 155058176 | nodes by k: 1 13312 64 0 0 0 0 0 0 | maximal by k: 0 13184 64 0 0 0 0 0 0 | planes 0 | 705.3s
+type 284 mult 576: candidates 23552 tests 485359744 | nodes by k: 1 23552 896 0 0 0 0 0 0 | maximal by k: 0 22656 896 0 0 0 0 0 0 | planes 0 | 713.8s
+type 285 mult 9216: candidates 5888 tests 30113792 | nodes by k: 1 5888 0 0 0 0 0 0 0 | maximal by k: 0 5888 0 0 0 0 0 0 0 | planes 0 | 716.2s
+type 286 mult 9216: candidates 8960 tests 70090752 | nodes by k: 1 8960 2688 0 0 0 0 0 0 | maximal by k: 0 8512 2688 0 0 0 0 0 0 | planes 0 | 719.2s
+type 287 mult 9216: candidates 7936 tests 54886400 | nodes by k: 1 7936 0 0 0 0 0 0 0 | maximal by k: 0 7936 0 0 0 0 0 0 0 | planes 0 | 721.8s
+type 288 mult 9216: candidates 11776 tests 121339904 | nodes by k: 1 11776 256 0 0 0 0 0 0 | maximal by k: 0 11648 256 0 0 0 0 0 0 | planes 0 | 725.4s
+type 289 mult 9216: candidates 7680 tests 51609600 | nodes by k: 1 7680 0 0 0 0 0 0 0 | maximal by k: 0 7680 0 0 0 0 0 0 0 | planes 0 | 727.9s
+type 290 mult 4608: candidates 13824 tests 166658048 | nodes by k: 1 13824 64 0 0 0 0 0 0 | maximal by k: 0 13696 64 0 0 0 0 0 0 | planes 0 | 732.1s
+type 291 mult 1152: candidates 11264 tests 106299424 | nodes by k: 1 11264 608 0 0 0 0 0 0 | maximal by k: 0 10848 608 0 0 0 0 0 0 | planes 0 | 735.5s
+type 292 mult 9216: candidates 6912 tests 41123840 | nodes by k: 1 6912 128 0 0 0 0 0 0 | maximal by k: 0 6848 128 0 0 0 0 0 0 | planes 0 | 738.1s
+type 293 mult 576: candidates 19456 tests 331218944 | nodes by k: 1 19456 1664 0 0 0 0 0 0 | maximal by k: 0 18432 1664 0 0 0 0 0 0 | planes 0 | 744.7s
+type 294 mult 18432: candidates 6016 tests 31191040 | nodes by k: 1 6016 1152 0 0 0 0 0 0 | maximal by k: 0 5824 1152 0 0 0 0 0 0 | planes 0 | 747.2s
+type 295 mult 1536: candidates 12800 tests 143261696 | nodes by k: 1 12800 5656 0 0 0 0 0 0 | maximal by k: 0 11856 5656 0 0 0 0 0 0 | planes 0 | 751.6s
+type 296 mult 2304: candidates 13312 tests 155058176 | nodes by k: 1 13312 64 0 0 0 0 0 0 | maximal by k: 0 13184 64 0 0 0 0 0 0 | planes 0 | 756.0s
+type 297 mult 18432: candidates 2824 tests 6783008 | nodes by k: 1 2824 0 0 0 0 0 0 0 | maximal by k: 0 2824 0 0 0 0 0 0 0 | planes 0 | 758.2s
+type 298 mult 9216: candidates 3240 tests 8992800 | nodes by k: 1 3240 520 0 0 0 0 0 0 | maximal by k: 0 3160 520 0 0 0 0 0 0 | planes 0 | 760.4s
+type 299 mult 73728: candidates 2712 tests 6308512 | nodes by k: 1 2712 0 0 0 0 0 0 0 | maximal by k: 0 2712 0 0 0 0 0 0 0 | planes 0 | 762.7s
+type 300 mult 18432: candidates 3368 tests 9682976 | nodes by k: 1 3368 16 0 0 0 0 0 0 | maximal by k: 0 3336 16 0 0 0 0 0 0 | planes 0 | 765.1s
+type 301 mult 4608: candidates 9216 tests 74268724 | nodes by k: 1 9216 208 8 0 0 0 0 0 | maximal by k: 0 8864 184 8 0 0 0 0 0 | planes 0 | 768.7s
+type 302 mult 4608: candidates 6400 tests 35569680 | nodes by k: 1 6400 24 0 0 0 0 0 0 | maximal by k: 0 6368 24 0 0 0 0 0 0 | planes 0 | 771.6s
+type 303 mult 36864: candidates 4160 tests 14751744 | nodes by k: 1 4160 0 0 0 0 0 0 0 | maximal by k: 0 4160 0 0 0 0 0 0 0 | planes 0 | 773.9s
+type 304 mult 18432: candidates 3944 tests 13172256 | nodes by k: 1 3944 4 0 0 0 0 0 0 | maximal by k: 0 3936 4 0 0 0 0 0 0 | planes 0 | 776.2s
+type 305 mult 73728: candidates 3000 tests 7752352 | nodes by k: 1 3000 0 0 0 0 0 0 0 | maximal by k: 0 3000 0 0 0 0 0 0 0 | planes 0 | 778.5s
+type 306 mult 18432: candidates 3720 tests 11747872 | nodes by k: 1 3720 512 0 0 0 0 0 0 | maximal by k: 0 3656 512 0 0 0 0 0 0 | planes 0 | 780.8s
+type 307 mult 9216: candidates 3112 tests 8102432 | nodes by k: 1 3112 12 0 0 0 0 0 0 | maximal by k: 0 3088 12 0 0 0 0 0 0 | planes 0 | 782.9s
+type 308 mult 4608: candidates 11008 tests 105365976 | nodes by k: 1 11008 2192 0 0 0 0 0 0 | maximal by k: 0 10588 2192 0 0 0 0 0 0 | planes 0 | 786.8s
+type 309 mult 2304: candidates 10752 tests 100483152 | nodes by k: 1 10752 2288 16 0 0 0 0 0 | maximal by k: 0 10088 2240 16 0 0 0 0 0 | planes 0 | 790.3s
+type 310 mult 18432: candidates 5888 tests 29790208 | nodes by k: 1 5888 1154 0 0 0 0 0 0 | maximal by k: 0 5692 1154 0 0 0 0 0 0 | planes 0 | 793.0s
+type 311 mult 18432: candidates 3144 tests 8488992 | nodes by k: 1 3144 4 0 0 0 0 0 0 | maximal by k: 0 3136 4 0 0 0 0 0 0 | planes 0 | 795.0s
+type 312 mult 9216: candidates 4264 tests 15822368 | nodes by k: 1 4264 140 0 0 0 0 0 0 | maximal by k: 0 4176 140 0 0 0 0 0 0 | planes 0 | 797.3s
+type 313 mult 73728: candidates 3160 tests 8515872 | nodes by k: 1 3160 0 0 0 0 0 0 0 | maximal by k: 0 3160 0 0 0 0 0 0 0 | planes 0 | 799.7s
+type 314 mult 147456: candidates 2968 tests 7565088 | nodes by k: 1 2968 0 0 0 0 0 0 0 | maximal by k: 0 2968 0 0 0 0 0 0 0 | planes 0 | 802.0s
+type 315 mult 36864: candidates 3192 tests 8838944 | nodes by k: 1 3192 0 0 0 0 0 0 0 | maximal by k: 0 3192 0 0 0 0 0 0 0 | planes 0 | 804.2s
+type 316 mult 73728: candidates 3032 tests 7919264 | nodes by k: 1 3032 0 0 0 0 0 0 0 | maximal by k: 0 3032 0 0 0 0 0 0 0 | planes 0 | 806.4s
+type 317 mult 18432: candidates 3048 tests 7997984 | nodes by k: 1 3048 8 0 0 0 0 0 0 | maximal by k: 0 3032 8 0 0 0 0 0 0 | planes 0 | 808.7s
+type 318 mult 18432: candidates 3400 tests 9498144 | nodes by k: 1 3400 0 0 0 0 0 0 0 | maximal by k: 0 3400 0 0 0 0 0 0 0 | planes 0 | 810.8s
+type 319 mult 147456: candidates 3064 tests 8117280 | nodes by k: 1 3064 0 0 0 0 0 0 0 | maximal by k: 0 3064 0 0 0 0 0 0 0 | planes 0 | 813.0s
+type 320 mult 73728: candidates 3160 tests 8512800 | nodes by k: 1 3160 0 0 0 0 0 0 0 | maximal by k: 0 3160 0 0 0 0 0 0 0 | planes 0 | 815.1s
+type 321 mult 36864: candidates 3000 tests 7529248 | nodes by k: 1 3000 0 0 0 0 0 0 0 | maximal by k: 0 3000 0 0 0 0 0 0 0 | planes 0 | 817.4s
+type 322 mult 36864: candidates 5824 tests 29331456 | nodes by k: 1 5824 0 0 0 0 0 0 0 | maximal by k: 0 5824 0 0 0 0 0 0 0 | planes 0 | 820.1s
+type 323 mult 18432: candidates 4992 tests 21221376 | nodes by k: 1 4992 0 0 0 0 0 0 0 | maximal by k: 0 4992 0 0 0 0 0 0 0 | planes 0 | 822.7s
+type 324 mult 36864: candidates 4928 tests 20756480 | nodes by k: 1 4928 0 0 0 0 0 0 0 | maximal by k: 0 4928 0 0 0 0 0 0 0 | planes 0 | 825.0s
+type 325 mult 73728: candidates 5696 tests 27758592 | nodes by k: 1 5696 0 0 0 0 0 0 0 | maximal by k: 0 5696 0 0 0 0 0 0 0 | planes 0 | 827.4s
+type 326 mult 9216: candidates 7040 tests 42655744 | nodes by k: 1 7040 40 0 0 0 0 0 0 | maximal by k: 0 6960 40 0 0 0 0 0 0 | planes 0 | 829.9s
+type 327 mult 36864: candidates 5568 tests 26400768 | nodes by k: 1 5568 0 0 0 0 0 0 0 | maximal by k: 0 5568 0 0 0 0 0 0 0 | planes 0 | 832.1s
+type 328 mult 18432: candidates 3368 tests 9662496 | nodes by k: 1 3368 4 0 0 0 0 0 0 | maximal by k: 0 3360 4 0 0 0 0 0 0 | planes 0 | 834.3s
+type 329 mult 18432: candidates 3208 tests 8971296 | nodes by k: 1 3208 0 0 0 0 0 0 0 | maximal by k: 0 3208 0 0 0 0 0 0 0 | planes 0 | 836.2s
+type 330 mult 73728: candidates 2808 tests 6781600 | nodes by k: 1 2808 0 0 0 0 0 0 0 | maximal by k: 0 2808 0 0 0 0 0 0 0 | planes 0 | 838.3s
+type 331 mult 18432: candidates 3144 tests 8337952 | nodes by k: 1 3144 0 0 0 0 0 0 0 | maximal by k: 0 3144 0 0 0 0 0 0 0 | planes 0 | 840.2s
+type 332 mult 9216: candidates 3240 tests 8937504 | nodes by k: 1 3240 16 0 0 0 0 0 0 | maximal by k: 0 3208 16 0 0 0 0 0 0 | planes 0 | 842.4s
+type 333 mult 9216: candidates 6784 tests 39411712 | nodes by k: 1 6784 40 0 0 0 0 0 0 | maximal by k: 0 6704 40 0 0 0 0 0 0 | planes 0 | 845.0s
+type 334 mult 18432: candidates 4608 tests 18354176 | nodes by k: 1 4608 0 0 0 0 0 0 0 | maximal by k: 0 4608 0 0 0 0 0 0 0 | planes 0 | 847.2s
+type 335 mult 4608: candidates 12288 tests 131285024 | nodes by k: 1 12288 128 0 0 0 0 0 0 | maximal by k: 0 12064 128 0 0 0 0 0 0 | planes 0 | 850.9s
+type 336 mult 4608: candidates 6912 tests 41598976 | nodes by k: 1 6912 48 0 0 0 0 0 0 | maximal by k: 0 6816 48 0 0 0 0 0 0 | planes 0 | 853.3s
+type 337 mult 9216: candidates 7040 tests 42655744 | nodes by k: 1 7040 1064 0 0 0 0 0 0 | maximal by k: 0 6832 1064 0 0 0 0 0 0 | planes 0 | 856.0s
+type 338 mult 18432: candidates 5248 tests 23384064 | nodes by k: 1 5248 0 0 0 0 0 0 0 | maximal by k: 0 5248 0 0 0 0 0 0 0 | planes 0 | 858.3s
+type 339 mult 18432: candidates 8448 tests 62373888 | nodes by k: 1 8448 0 0 0 0 0 0 0 | maximal by k: 0 8448 0 0 0 0 0 0 0 | planes 0 | 861.2s
+type 340 mult 36864: candidates 5568 tests 26808320 | nodes by k: 1 5568 0 0 0 0 0 0 0 | maximal by k: 0 5568 0 0 0 0 0 0 0 | planes 0 | 863.7s
+type 341 mult 9216: candidates 6784 tests 39411712 | nodes by k: 1 6784 1064 0 0 0 0 0 0 | maximal by k: 0 6576 1064 0 0 0 0 0 0 | planes 0 | 866.0s
+type 342 mult 18432: candidates 5376 tests 24694784 | nodes by k: 1 5376 0 0 0 0 0 0 0 | maximal by k: 0 5376 0 0 0 0 0 0 0 | planes 0 | 868.2s
+type 343 mult 2304: candidates 10752 tests 100745248 | nodes by k: 1 10752 672 0 0 0 0 0 0 | maximal by k: 0 10240 672 0 0 0 0 0 0 | planes 0 | 871.6s
+type 344 mult 18432: candidates 6272 tests 34037760 | nodes by k: 1 6272 0 0 0 0 0 0 0 | maximal by k: 0 6272 0 0 0 0 0 0 0 | planes 0 | 874.5s
+type 345 mult 4608: candidates 7936 tests 53198848 | nodes by k: 1 7936 0 0 0 0 0 0 0 | maximal by k: 0 7936 0 0 0 0 0 0 0 | planes 0 | 877.2s
+type 346 mult 2304: candidates 9728 tests 82657312 | nodes by k: 1 9728 672 0 0 0 0 0 0 | maximal by k: 0 9184 672 0 0 0 0 0 0 | planes 0 | 880.2s
+type 347 mult 288: candidates 28672 tests 719323392 | nodes by k: 1 28672 2560 0 0 0 0 0 0 | maximal by k: 0 26112 2560 0 0 0 0 0 0 | planes 0 | 892.2s
+type 348 mult 1152: candidates 25600 tests 570169632 | nodes by k: 1 25600 11232 112 0 0 0 0 0 | maximal by k: 0 22808 10956 112 0 0 0 0 0 | planes 0 | 902.1s
+type 349 mult 288: candidates 51200 tests 2293764800 | nodes by k: 1 51200 23616 320 0 0 0 0 0 | maximal by k: 0 44992 22656 320 0 0 0 0 0 | planes 0 | 938.1s
+type 350 mult 4608: candidates 6656 tests 36896768 | nodes by k: 1 6656 0 0 0 0 0 0 0 | maximal by k: 0 6656 0 0 0 0 0 0 0 | planes 0 | 940.6s
+type 351 mult 4608: candidates 11776 tests 121044992 | nodes by k: 1 11776 4648 0 0 0 0 0 0 | maximal by k: 0 11056 4648 0 0 0 0 0 0 | planes 0 | 944.5s
+type 352 mult 4608: candidates 13312 tests 155058176 | nodes by k: 1 13312 0 0 0 0 0 0 0 | maximal by k: 0 13312 0 0 0 0 0 0 0 | planes 0 | 948.7s
+type 353 mult 2304: candidates 13312 tests 155058176 | nodes by k: 1 13312 0 0 0 0 0 0 0 | maximal by k: 0 13312 0 0 0 0 0 0 0 | planes 0 | 952.9s
+type 354 mult 1152: candidates 23552 tests 478937120 | nodes by k: 1 23552 8960 0 0 0 0 0 0 | maximal by k: 0 21824 8960 0 0 0 0 0 0 | planes 0 | 961.7s
+type 355 mult 1536: candidates 7680 tests 49152000 | nodes by k: 1 7680 0 0 0 0 0 0 0 | maximal by k: 0 7680 0 0 0 0 0 0 0 | planes 0 | 964.5s
+type 356 mult 96: candidates 36864 tests 1189085184 | nodes by k: 1 36864 4608 0 0 0 0 0 0 | maximal by k: 0 34560 4608 0 0 0 0 0 0 | planes 0 | 984.5s
+DONE
+n=11 H=Z5 d=2: loaded 33 2-net types from types11_5.txt
+2-net types: 33 (0.0s)
+NET k=12 maximal=1 cyclic3=220/220 canon=CCCCCCCCCCCCAABGBGBGBGBGBGBGBGBGBGBGBGAABGCHDIEJFKGBHCIDJEKFBGGBAAEJKFDIIDFKCHJEHCBGBGHCJEAAFKGBEJCHBGDIKFIDBGIDFKKFAABGHCJEDICHEJGBBGJEIDBGGBAACHHCKFEJDIFKBGKFDIJECHHCAABGIDGBFKEJBGBGKFHCEJCHGBAAJEFKIDDIBGCHHCGBIDFKDIEJAAKFBGJEBGDIEJIDHCJEBGKFFKAAGBCHBGEJCHFKJEIDKFDIGBBGAAHCBGFKGBDIBGKFJEIDEJHCCHAA
+type 0 mult 25: candidates 147280 tests 4594114800 | nodes by k: 1 147280 20800 960 940 1008 840 480 180 40 4 | maximal by k: 0 130560 19780 80 100 0 0 0 0 0 4 | planes 4 | 93.1s
+type 1 mult 500: candidates 142704 tests 4282274870 | nodes by k: 1 142704 3260 8 0 0 0 0 0 0 0 | maximal by k: 0 137518 3236 8 0 0 0 0 0 0 0 | planes 0 | 161.9s
+type 2 mult 500: candidates 140890 tests 4169103740 | nodes by k: 1 140890 2244 0 0 0 0 0 0 0 0 | maximal by k: 0 136924 2244 0 0 0 0 0 0 0 0 | planes 0 | 227.5s
+type 3 mult 100: candidates 137500 tests 3968477620 | nodes by k: 1 137500 3000 0 0 0 0 0 0 0 0 | maximal by k: 0 132700 3000 0 0 0 0 0 0 0 0 | planes 0 | 291.6s
+type 4 mult 50: candidates 145860 tests 4459108160 | nodes by k: 1 145860 3840 0 0 0 0 0 0 0 0 | maximal by k: 0 140160 3840 0 0 0 0 0 0 0 0 | planes 0 | 363.4s
+type 5 mult 250: candidates 136048 tests 3896877600 | nodes by k: 1 136048 2564 0 0 0 0 0 0 0 0 | maximal by k: 0 131776 2564 0 0 0 0 0 0 0 0 | planes 0 | 424.0s
+type 6 mult 500: candidates 142920 tests 4290764992 | nodes by k: 1 142920 1640 0 0 0 0 0 0 0 0 | maximal by k: 0 139796 1640 0 0 0 0 0 0 0 0 | planes 0 | 492.6s
+type 7 mult 1000: candidates 138460 tests 4022272570 | nodes by k: 1 138460 1728 0 0 0 0 0 0 0 0 | maximal by k: 0 135154 1728 0 0 0 0 0 0 0 0 | planes 0 | 557.3s
+type 8 mult 1000: candidates 139248 tests 4065677060 | nodes by k: 1 139248 1490 0 0 0 0 0 0 0 0 | maximal by k: 0 136352 1490 0 0 0 0 0 0 0 0 | planes 0 | 622.7s
+type 9 mult 500: candidates 137192 tests 3954305882 | nodes by k: 1 137192 1498 0 0 0 0 0 0 0 0 | maximal by k: 0 134304 1498 0 0 0 0 0 0 0 0 | planes 0 | 687.4s
+type 10 mult 1000: candidates 139880 tests 4106203016 | nodes by k: 1 139880 1458 0 0 0 0 0 0 0 0 | maximal by k: 0 137056 1458 0 0 0 0 0 0 0 0 | planes 0 | 761.7s
+type 11 mult 1000: candidates 138658 tests 4031730490 | nodes by k: 1 138658 1380 0 0 0 0 0 0 0 0 | maximal by k: 0 135980 1380 0 0 0 0 0 0 0 0 | planes 0 | 837.7s
+type 12 mult 1000: candidates 135304 tests 3834888580 | nodes by k: 1 135304 1652 0 0 0 0 0 0 0 0 | maximal by k: 0 132276 1652 0 0 0 0 0 0 0 0 | planes 0 | 910.8s
+type 13 mult 1000: candidates 136856 tests 3928812682 | nodes by k: 1 136856 1332 0 0 0 0 0 0 0 0 | maximal by k: 0 134258 1332 0 0 0 0 0 0 0 0 | planes 0 | 983.1s
+type 14 mult 500: candidates 136234 tests 3890609636 | nodes by k: 1 136234 1976 0 0 0 0 0 0 0 0 | maximal by k: 0 132646 1976 0 0 0 0 0 0 0 0 | planes 0 | 1055.6s
+type 15 mult 200: candidates 147190 tests 4551308400 | nodes by k: 1 147190 1860 0 0 0 0 0 0 0 0 | maximal by k: 0 143600 1860 0 0 0 0 0 0 0 0 | planes 0 | 1143.0s
+type 16 mult 200: candidates 138820 tests 4042028280 | nodes by k: 1 138820 1740 0 0 0 0 0 0 0 0 | maximal by k: 0 135420 1740 0 0 0 0 0 0 0 0 | planes 0 | 1221.4s
+type 17 mult 500: candidates 135470 tests 3852517684 | nodes by k: 1 135470 1620 0 0 0 0 0 0 0 0 | maximal by k: 0 132538 1620 0 0 0 0 0 0 0 0 | planes 0 | 1296.6s
+type 18 mult 250: candidates 139280 tests 4066136020 | nodes by k: 1 139280 1976 0 0 0 0 0 0 0 0 | maximal by k: 0 135872 1976 0 0 0 0 0 0 0 0 | planes 0 | 1374.8s
+type 19 mult 100: candidates 133160 tests 3719636760 | nodes by k: 1 133160 3200 0 0 0 0 0 0 0 0 | maximal by k: 0 129030 3200 0 0 0 0 0 0 0 0 | planes 0 | 1446.2s
+type 20 mult 250: candidates 136756 tests 3926902688 | nodes by k: 1 136756 2240 0 0 0 0 0 0 0 0 | maximal by k: 0 132660 2240 0 0 0 0 0 0 0 0 | planes 0 | 1522.2s
+type 21 mult 1000: candidates 137492 tests 3962691670 | nodes by k: 1 137492 1376 0 0 0 0 0 0 0 0 | maximal by k: 0 134800 1376 0 0 0 0 0 0 0 0 | planes 0 | 1597.8s
+type 22 mult 500: candidates 137004 tests 3932464008 | nodes by k: 1 137004 1406 0 0 0 0 0 0 0 0 | maximal by k: 0 134248 1406 0 0 0 0 0 0 0 0 | planes 0 | 1669.5s
+type 23 mult 1000: candidates 134524 tests 3785777052 | nodes by k: 1 134524 1676 0 0 0 0 0 0 0 0 | maximal by k: 0 131356 1676 0 0 0 0 0 0 0 0 | planes 0 | 1740.2s
+type 24 mult 500: candidates 136736 tests 3919660284 | nodes by k: 1 136736 1534 0 0 0 0 0 0 0 0 | maximal by k: 0 133756 1534 0 0 0 0 0 0 0 0 | planes 0 | 1810.7s
+type 25 mult 200: candidates 141670 tests 4212968650 | nodes by k: 1 141670 1580 0 0 0 0 0 0 0 0 | maximal by k: 0 138570 1580 0 0 0 0 0 0 0 0 | planes 0 | 1888.8s
+type 26 mult 100: candidates 132410 tests 3679541400 | nodes by k: 1 132410 3060 0 0 0 0 0 0 0 0 | maximal by k: 0 127610 3060 0 0 0 0 0 0 0 0 | planes 0 | 1949.9s
+type 27 mult 250: candidates 134268 tests 3777132816 | nodes by k: 1 134268 1744 0 0 0 0 0 0 0 0 | maximal by k: 0 131080 1744 0 0 0 0 0 0 0 0 | planes 0 | 2011.6s
+type 28 mult 200: candidates 139870 tests 4106344720 | nodes by k: 1 139870 1660 0 0 0 0 0 0 0 0 | maximal by k: 0 136570 1660 0 0 0 0 0 0 0 0 | planes 0 | 2079.1s
+type 29 mult 100: candidates 132580 tests 3666431560 | nodes by k: 1 132580 2600 0 0 0 0 0 0 0 0 | maximal by k: 0 128240 2600 0 0 0 0 0 0 0 0 | planes 0 | 2137.4s
+type 30 mult 100: candidates 135460 tests 3853644160 | nodes by k: 1 135460 2320 0 0 0 0 0 0 0 0 | maximal by k: 0 131980 2320 0 0 0 0 0 0 0 0 | planes 0 | 2199.2s
+type 31 mult 5: candidates 114600 tests 2768870000 | nodes by k: 1 114600 15600 0 0 0 0 0 0 0 0 | maximal by k: 0 100400 15600 0 0 0 0 0 0 0 0 | planes 0 | 2245.8s
+type 32 mult 20: candidates 151900 tests 4857136500 | nodes by k: 1 151900 2300 0 0 0 0 0 0 0 0 | maximal by k: 0 147300 2300 0 0 0 0 0 0 0 0 | planes 0 | 2325.8s
+DONE

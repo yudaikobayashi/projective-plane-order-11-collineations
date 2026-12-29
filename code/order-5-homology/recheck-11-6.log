@@ -1,0 +1,16 @@
+quotient k=2: generated 2772, classes 1
+quotient k=3: generated 600, classes 1
+quotient k=4: generated 126, classes 3
+quotient k=5: generated 52, classes 2
+quotient k=6: generated 22, classes 5
+P#0 |Aut P|=5(perm)x2 nodes=42982 raw=5 gaugeclasses=4 isoclasses=1  11.8s
+  net#0.0 orbit=4 V0[3]: 1x20 V0[4]: 3x15 V0[5]: 6x6 V0[6]: 10x1 transversals=66 ext: 1 1 1 1 1 1 maxclasses=12 completions=1
+P#1 |Aut P|=6(perm)x2 nodes=43031 raw=5 gaugeclasses=4 isoclasses=1  11.7s
+  net#1.0 orbit=4 V0[3]: 1x20 V0[4]: 3x15 V0[5]: 6x6 V0[6]: 10x1 transversals=66 ext: 1 1 1 1 1 1 maxclasses=12 completions=1
+P#2 |Aut P|=12(perm)x2 nodes=54811 raw=10 gaugeclasses=8 isoclasses=2  14.9s
+  net#2.0 orbit=4 V0[3]: 0x20 V0[4]: 0x15 V0[5]: 0x6 V0[6]: 2x1 transversals=6 ext: 0 0 0 0 0 0 maxclasses=6 completions=0
+  net#2.1 orbit=4 V0[3]: 1x20 V0[4]: 3x15 V0[5]: 6x6 V0[6]: 10x1 transversals=66 ext: 1 1 1 1 1 1 maxclasses=12 completions=1
+P#3 |Aut P|=12(perm)x2 nodes=54724 raw=0 gaugeclasses=0 isoclasses=0  13.9s
+P#4 |Aut P|=4(perm)x2 nodes=54692 raw=5 gaugeclasses=4 isoclasses=1  11.5s
+  net#4.0 orbit=4 V0[3]: 1x20 V0[4]: 3x15 V0[5]: 6x6 V0[6]: 10x1 transversals=66 ext: 1 1 1 1 1 1 maxclasses=12 completions=1
+TOTAL n=11 k=6 quotients=5 gaugeclasses=20 isoclasses=5  cpu 63.9s

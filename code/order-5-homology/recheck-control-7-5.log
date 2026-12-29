@@ -1,0 +1,7 @@
+quotient k=2: generated 140, classes 1
+quotient k=3: generated 36, classes 1
+quotient k=4: generated 10, classes 2
+quotient k=5: generated 8, classes 1
+P#0 |Aut P|=6(perm)x2 nodes=19 raw=3 gaugeclasses=2 isoclasses=1  0.0s
+  net#0.0 orbit=2 V0[3]: 1x10 V0[4]: 3x5 V0[5]: 6x1 transversals=21 ext: 1 1 1 maxclasses=8 completions=1
+TOTAL n=7 k=5 quotients=1 gaugeclasses=2 isoclasses=1  cpu 0.0s

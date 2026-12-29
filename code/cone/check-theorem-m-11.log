@@ -1,0 +1,65 @@
+Desargues p=11 r_j: 2 3 4 5 6 7 8 9 10  R_j perp R_-j: 1  nu_j(K)-nu_-j(K^c)=|K|-r_j: 1
+k=12 Desarg-type Col_j MDS length p+1, rank 10 : 1
+k=12 Desarg-type Col_j MDS length p+1, rank 2 : 1
+k=12 Desarg-type Col_j MDS length p+1, rank 4 : 1
+k=12 Desarg-type Col_j MDS length p+1, rank 8 : 1
+k=12 Desarg-type R_j|K MDS with rank 10<k : 1
+k=12 Desarg-type R_j|K MDS with rank 2<k : 1
+k=12 Desarg-type R_j|K MDS with rank 4<k : 1
+k=12 Desarg-type R_j|K MDS with rank 8<k : 1
+k=12 Desarg-type nu=1098765432 : 1
+k=12 nets : 1
+k=3 Desarg-type Col_j MDS length p+1, rank 2 : 36
+k=3 Desarg-type R_j|K MDS with rank 2<k : 36
+k=3 Desarg-type nu=000000001 : 9
+k=3 Desarg-type nu=000000100 : 9
+k=3 Desarg-type nu=001000000 : 9
+k=3 Desarg-type nu=100000000 : 9
+k=3 nets : 8352
+k=3 non-Desarg nu=000000000 : 8316
+k=4 Desarg-type Col_j MDS length p+1, rank 2 : 288
+k=4 Desarg-type Col_j MDS length p+1, rank 4 : 288
+k=4 Desarg-type R_j|K MDS with rank 2<k : 288
+k=4 Desarg-type nu=000000012 : 72
+k=4 Desarg-type nu=000100200 : 72
+k=4 Desarg-type nu=002001000 : 72
+k=4 Desarg-type nu=210000000 : 72
+k=4 nets : 24960
+k=4 non-Desarg nu=000000000 : 22656
+k=4 non-Desarg nu=000000001 : 288
+k=4 non-Desarg nu=000000010 : 216
+k=4 non-Desarg nu=000000100 : 288
+k=4 non-Desarg nu=000001000 : 216
+k=4 non-Desarg nu=000100000 : 216
+k=4 non-Desarg nu=001000000 : 288
+k=4 non-Desarg nu=010000000 : 216
+k=4 non-Desarg nu=100000000 : 288
+k=5 Desarg-type Col_j MDS length p+1, rank 2 : 2304
+k=5 Desarg-type Col_j MDS length p+1, rank 4 : 2304
+k=5 Desarg-type R_j|K MDS with rank 2<k : 2304
+k=5 Desarg-type R_j|K MDS with rank 4<k : 2304
+k=5 Desarg-type nu=000000123 : 576
+k=5 Desarg-type nu=003002001 : 576
+k=5 Desarg-type nu=100200300 : 576
+k=5 Desarg-type nu=321000000 : 576
+k=5 nets : 4608
+k=5 non-Desarg R_j|K MDS with rank 4<k : 768
+k=5 non-Desarg nu=000000000 : 1920
+k=5 non-Desarg nu=000000101 : 96
+k=5 non-Desarg nu=001000001 : 96
+k=5 non-Desarg nu=100000100 : 96
+k=5 non-Desarg nu=101000000 : 96
+k=6 Desarg-type Col_j MDS length p+1, rank 2 : 8064
+k=6 Desarg-type Col_j MDS length p+1, rank 4 : 8064
+k=6 Desarg-type R_j|K MDS with rank 2<k : 8064
+k=6 Desarg-type R_j|K MDS with rank 4<k : 8064
+k=6 Desarg-type nu=000001234 : 2016
+k=6 Desarg-type nu=014003002 : 2016
+k=6 Desarg-type nu=200300410 : 2016
+k=6 Desarg-type nu=432100000 : 2016
+k=6 nets : 9024
+k=6 non-Desarg nu=000001010 : 240
+k=6 non-Desarg nu=000100010 : 240
+k=6 non-Desarg nu=010001000 : 240
+k=6 non-Desarg nu=010100000 : 240
+DONE

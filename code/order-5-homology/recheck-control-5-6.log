@@ -1,0 +1,8 @@
+quotient k=2: generated 30, classes 1
+quotient k=3: generated 8, classes 1
+quotient k=4: generated 3, classes 1
+quotient k=5: generated 2, classes 1
+quotient k=6: generated 1, classes 1
+P#0 |Aut P|=120(perm)x2 nodes=16 raw=2 gaugeclasses=1 isoclasses=1  0.0s
+  net#0.0 orbit=1 V0[3]: 1x20 rank=15
+TOTAL n=5 k=6 quotients=1 gaugeclasses=1 isoclasses=1  cpu 0.0s
